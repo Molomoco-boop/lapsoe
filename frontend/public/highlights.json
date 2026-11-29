@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T13:57:16.563259Z",
+  "generated_at": "2026-11-29T13:59:43.100366Z",
   "generated_by": "github-actions",
   "architecture": {
     "homepage": "cached_highlights_on_github",
@@ -8,13 +8,13 @@
   },
   "bdns_totals": {
     "convocatorias_total": 667984,
-    "concesiones_total": 32221525,
+    "concesiones_total": 32222663,
     "provenance": "BDNS API totalElements",
     "data_kind": "official"
   },
   "placsp_meta": {
-    "feed_updated": "2026-11-28T03:01:05.080+01:00",
-    "entries_sampled": 59,
+    "feed_updated": "2026-11-29T03:00:43.149+01:00",
+    "entries_sampled": 80,
     "provenance": "PLACSP Atom sindicacion_1044",
     "data_kind": "official_sample"
   },
@@ -22,7 +22,7 @@
     {
       "id": "bdns-universe",
       "eyebrow": "Universo BDNS · oficial",
-      "value_num": 32221525,
+      "value_num": 32222663,
       "value_kind": "number",
       "title": "concesiones de ayudas registradas",
       "note": "Metadato oficial totalElements",
@@ -32,11 +32,11 @@
     {
       "id": "top-grant-window",
       "eyebrow": "Ayuda más alta · últimos días",
-      "value_num": 157405,
+      "value_num": 800000,
       "value_kind": "euro",
-      "title": "FUNDACION GRUPO CAJAMAR",
-      "note": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES · 2026-11-27 · concedido ≠ pagado",
-      "href": "/subvenciones/160154944",
+      "title": "RUTAS DEL CANTABRICO SL",
+      "note": "ILLES BALEARS · 2026-11-27 · concedido ≠ pagado",
+      "href": "/subvenciones/160157863",
       "data_kind": "official"
     },
     {
@@ -52,6 +52,18 @@
   ],
   "top_grants": [
     {
+      "id": 160157863,
+      "fecha": "2026-11-27",
+      "importe": 800000,
+      "beneficiario": "RUTAS DEL CANTABRICO SL",
+      "nif": "B95227815",
+      "convocatoria": "convocatoria pública de subvenciones para actuaciones de apoyo a la movilidad eléctrica - programa de incentivos 2 ayudas de Estado (programa MOVES III 2025)",
+      "territorio": "ILLES BALEARS",
+      "organo": "DIRECCIÓN GENERAL DE ECONOMÍA CIRCULAR, TRANSICIÓN ENERGÉTICA Y CAMBIO CLIMÁTICO",
+      "data_kind": "official",
+      "window": "2026-11-26 → 2026-11-29"
+    },
+    {
       "id": 160154944,
       "fecha": "2026-11-27",
       "importe": 157405,
@@ -61,7 +73,7 @@
       "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
       "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
       "data_kind": "official",
-      "window": "2026-11-25 → 2026-11-28"
+      "window": "2026-11-26 → 2026-11-29"
     },
     {
       "id": 160154915,
@@ -73,7 +85,7 @@
       "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
       "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
       "data_kind": "official",
-      "window": "2026-11-25 → 2026-11-28"
+      "window": "2026-11-26 → 2026-11-29"
     },
     {
       "id": 160154936,
@@ -85,19 +97,7 @@
       "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
       "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
       "data_kind": "official",
-      "window": "2026-11-25 → 2026-11-28"
-    },
-    {
-      "id": 160154855,
-      "fecha": "2026-11-27",
-      "importe": 148753,
-      "beneficiario": "FUNDACION ANDALUZA PARA EL DESARROLLO AEROESPACIAL",
-      "nif": "G91649616",
-      "convocatoria": "Resolución de 10 de diciembre de 2025 de la Presidencia del CDTI E.P.E., por la que se aprueba la convocatoria para el año 2025 de ayudas destinadas a Ecosistemas de Innovación y Transferencia.",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
-      "data_kind": "official",
-      "window": "2026-11-25 → 2026-11-28"
+      "window": "2026-11-26 → 2026-11-29"
     },
     {
       "id": 160154937,
@@ -109,7 +109,7 @@
       "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
       "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
       "data_kind": "official",
-      "window": "2026-11-25 → 2026-11-28"
+      "window": "2026-11-26 → 2026-11-29"
     },
     {
       "id": 160154948,
@@ -121,7 +121,7 @@
       "territorio": "COMUNIDAD FORAL DE NAVARRA",
       "organo": "SERVICIO NAVARRO DE EMPLEO - NAFAR LANSARE",
       "data_kind": "official",
-      "window": "2026-11-25 → 2026-11-28"
+      "window": "2026-11-26 → 2026-11-29"
     },
     {
       "id": 160154927,
@@ -133,7 +133,7 @@
       "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
       "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
       "data_kind": "official",
-      "window": "2026-11-25 → 2026-11-28"
+      "window": "2026-11-26 → 2026-11-29"
     },
     {
       "id": 160154950,
@@ -145,7 +145,7 @@
       "territorio": "COMUNIDAD FORAL DE NAVARRA",
       "organo": "SERVICIO NAVARRO DE EMPLEO - NAFAR LANSARE",
       "data_kind": "official",
-      "window": "2026-11-25 → 2026-11-28"
+      "window": "2026-11-26 → 2026-11-29"
     },
     {
       "id": 160154928,
@@ -157,7 +157,7 @@
       "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
       "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
       "data_kind": "official",
-      "window": "2026-11-25 → 2026-11-28"
+      "window": "2026-11-26 → 2026-11-29"
     },
     {
       "id": 160154931,
@@ -169,7 +169,7 @@
       "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
       "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
       "data_kind": "official",
-      "window": "2026-11-25 → 2026-11-28"
+      "window": "2026-11-26 → 2026-11-29"
     },
     {
       "id": 160154949,
@@ -181,7 +181,7 @@
       "territorio": "COMUNIDAD FORAL DE NAVARRA",
       "organo": "SERVICIO NAVARRO DE EMPLEO - NAFAR LANSARE",
       "data_kind": "official",
-      "window": "2026-11-25 → 2026-11-28"
+      "window": "2026-11-26 → 2026-11-29"
     },
     {
       "id": 160154913,
@@ -193,19 +193,7 @@
       "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
       "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
       "data_kind": "official",
-      "window": "2026-11-25 → 2026-11-28"
-    },
-    {
-      "id": 160154847,
-      "fecha": "2026-11-27",
-      "importe": 103694,
-      "beneficiario": "ASOCIACION DE INVESTIGACION Y COOPERACION INDUSTRIAL DE ANDALUCIA “F. DE PAULA ROJAS”",
-      "nif": "G41099946",
-      "convocatoria": "Resolución de 10 de diciembre de 2025 de la Presidencia del CDTI E.P.E., por la que se aprueba la convocatoria para el año 2025 de ayudas destinadas a Ecosistemas de Innovación y Transferencia.",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
-      "data_kind": "official",
-      "window": "2026-11-25 → 2026-11-28"
+      "window": "2026-11-26 → 2026-11-29"
     },
     {
       "id": 160154900,
@@ -217,7 +205,7 @@
       "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
       "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
       "data_kind": "official",
-      "window": "2026-11-25 → 2026-11-28"
+      "window": "2026-11-26 → 2026-11-29"
     },
     {
       "id": 160154897,
@@ -229,7 +217,19 @@
       "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
       "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
       "data_kind": "official",
-      "window": "2026-11-25 → 2026-11-28"
+      "window": "2026-11-26 → 2026-11-29"
+    },
+    {
+      "id": 160154914,
+      "fecha": "2026-11-27",
+      "importe": 96834,
+      "beneficiario": "NATURALES DEL HIERRO S COOP AND",
+      "nif": "F13698253",
+      "convocatoria": "Resolución de 10 de diciembre de 2025 de la Presidencia del CDTI E.P.E., por la que se aprueba la convocatoria para el año 2025 de ayudas destinadas a Ecosistemas de Innovación y Transferencia.",
+      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
+      "data_kind": "official",
+      "window": "2026-11-26 → 2026-11-29"
     }
   ],
   "top_contracts": [
@@ -258,11 +258,27 @@
       "data_kind": "official_sample"
     },
     {
+      "folder": "2026/01339",
+      "title": "Obras para la mejora de las unidades destinadas a pacientes con enfermedades raras y ELA en el Pabellón Ampuero (Hospital Universitario Basurto)",
+      "organo": "OSAKIDETZA - Servicio Vasco de Salud -Director General",
+      "importe": 3992503.93,
+      "source_url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/exposakisap2026001339/es_doc/index.html",
+      "data_kind": "official_sample"
+    },
+    {
       "folder": "CONTR 2025 0000739902",
       "title": "0001123/2025 suministro de material de prótesis osteoarticulares de cadera (subgrupo 04.06), con disponibilidad de uso de determinado instrumental y equipamiento necesarios para su implantación con destino a los centros sanitarios de la provincia de cádiz",
       "organo": "Servicio Andaluz de Salud",
       "importe": 3299372.74,
       "source_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=936288",
+      "data_kind": "official_sample"
+    },
+    {
+      "folder": "2024/02694",
+      "title": "Suministro de Risankizumab (DOE)",
+      "organo": "OSAKIDETZA - Servicio Vasco de Salud -Director General",
+      "importe": 3296344.4,
+      "source_url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/exposakisap2024002694/es_doc/index.html",
       "data_kind": "official_sample"
     },
     {
@@ -282,27 +298,11 @@
       "data_kind": "official_sample"
     },
     {
-      "folder": "008.LO.2026",
-      "title": "Obras de mantenimiento, reparación, conservación y mejora constructiva y del estándar ambiental en los centros de comunicaciones gestionados por ITELAZPI, SA.",
-      "organo": "ITELAZPI, S.A.-Consejo de Administración - ITELAZPI, S.A.",
-      "importe": 2200000.0,
-      "source_url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso736321/es_doc/index.html",
-      "data_kind": "official_sample"
-    },
-    {
       "folder": "ICFO-2026-050",
       "title": "ICFO-2026-050 Subministrament, instal·lació i posada en funcionament d’un Wafer Bonding Line per a l’ICFO, finançat pel programa FEDER Catalunya 2021‐2027.",
       "organo": "ICFO - Institut de Ciències Fotòniques",
       "importe": 2185000.0,
       "source_url": "https://contractaciopublica.cat/ca/detall-publicacio/5a64ab14-19bb-411c-9e3c-e41686def126/300954427",
-      "data_kind": "official_sample"
-    },
-    {
-      "folder": "6325",
-      "title": "Servicio tipo SaaS de SAP Business Data Cloud",
-      "organo": "LANTIK-Diputado Foral y Presidente/a",
-      "importe": 1357411.08,
-      "source_url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expgebizkaia3682967/es_doc/index.html",
       "data_kind": "official_sample"
     },
     {
@@ -330,6 +330,14 @@
       "data_kind": "official_sample"
     },
     {
+      "folder": "20261021",
+      "title": "Contratación de los servicios de limpieza general de edificio Tabakalera del CICC",
+      "organo": "Tabakalera - Centro Internacional de Cultura Contemporánea-Gerencia y/o Director de Cultura, Presidente ó Vicepresidente del Consejo de Administración",
+      "importe": 1008000.5,
+      "source_url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso751389/es_doc/index.html",
+      "data_kind": "official_sample"
+    },
+    {
       "folder": "6012600287",
       "title": "Suministro para el diseño, fabricación, suministro, supervisión premontaje y montaje de ADV para las obras de instalación de una nueva Bretelle en el saco de Hospital de Henares en Línea 7",
       "organo": "Metro de Madrid, S.A.",
@@ -343,14 +351,6 @@
       "organo": "Consorci Port de Mataró",
       "importe": 800000.0,
       "source_url": "https://contractaciopublica.cat/ca/detall-publicacio/5ad42212-3fb0-4d83-9d80-397c4c60bbb3/300954363",
-      "data_kind": "official_sample"
-    },
-    {
-      "folder": "2026/98",
-      "title": "Substitució dels muntants elèctrics de baixa tensió que donen servei als espais de la part vella de la Facultat de Química, costat Diagonal, i la reforma parcial del quadre elèctric general de baixa tensió amb l’objectiu de millorar la seva funcionalitat, el seu manteniment i la seva seguretat, d’acord amb el que es descriu en el projecte executiu, aprovat en data 29 de juliol de 2026.",
-      "organo": "Universitat de Barcelona",
-      "importe": 537190.02,
-      "source_url": "https://contractaciopublica.cat/ca/detall-publicacio/fcddcb46-bfe6-46a6-ab6e-a20223659dc5/300954299",
       "data_kind": "official_sample"
     }
   ],
