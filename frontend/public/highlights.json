@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:59:43.100366Z",
+  "generated_at": "2026-11-30T16:40:24.160017Z",
   "generated_by": "github-actions",
   "architecture": {
     "homepage": "cached_highlights_on_github",
@@ -7,13 +7,13 @@
     "hosting_note": "PC apagado OK: Pages + Worker + caché en GitHub."
   },
   "bdns_totals": {
-    "convocatorias_total": 667984,
-    "concesiones_total": 32222663,
+    "convocatorias_total": 668239,
+    "concesiones_total": 32291784,
     "provenance": "BDNS API totalElements",
     "data_kind": "official"
   },
   "placsp_meta": {
-    "feed_updated": "2026-11-29T03:00:43.149+01:00",
+    "feed_updated": "2026-11-30T03:00:44.064+01:00",
     "entries_sampled": 80,
     "provenance": "PLACSP Atom sindicacion_1044",
     "data_kind": "official_sample"
@@ -22,7 +22,7 @@
     {
       "id": "bdns-universe",
       "eyebrow": "Universo BDNS · oficial",
-      "value_num": 32222663,
+      "value_num": 32291784,
       "value_kind": "number",
       "title": "concesiones de ayudas registradas",
       "note": "Metadato oficial totalElements",
@@ -32,215 +32,207 @@
     {
       "id": "top-grant-window",
       "eyebrow": "Ayuda más alta · últimos días",
-      "value_num": 800000,
+      "value_num": 309308.26,
       "value_kind": "euro",
-      "title": "RUTAS DEL CANTABRICO SL",
-      "note": "ILLES BALEARS · 2026-11-27 · concedido ≠ pagado",
-      "href": "/subvenciones/160157863",
+      "title": "CASTILLO-ARNEDO, SL",
+      "note": "LA RIOJA · 2026-11-30 · concedido ≠ pagado",
+      "href": "/subvenciones/160232890",
       "data_kind": "official"
     },
     {
       "id": "top-contract-feed",
       "eyebrow": "Contrato top · feed PLACSP",
-      "value_num": 34502081.25,
+      "value_num": 12650000.0,
       "value_kind": "euro",
-      "title": "Servicio Andaluz de Salud",
-      "note": "0001281/2025 servicio de terapias respiratorias domiciliarias a los pacientes beneficiarios del servicio andaluz de salu",
+      "title": "Agencia de Seguridad y Emergencias Madrid 112",
+      "note": "Suministro de 11 unidades de autoescalera automática (AEA) con destino al cuerpo de bomberos de la Comunidad de Madrid",
       "href": "/contratos",
       "data_kind": "official_sample"
     }
   ],
   "top_grants": [
     {
-      "id": 160157863,
-      "fecha": "2026-11-27",
-      "importe": 800000,
-      "beneficiario": "RUTAS DEL CANTABRICO SL",
-      "nif": "B95227815",
-      "convocatoria": "convocatoria pública de subvenciones para actuaciones de apoyo a la movilidad eléctrica - programa de incentivos 2 ayudas de Estado (programa MOVES III 2025)",
-      "territorio": "ILLES BALEARS",
-      "organo": "DIRECCIÓN GENERAL DE ECONOMÍA CIRCULAR, TRANSICIÓN ENERGÉTICA Y CAMBIO CLIMÁTICO",
+      "id": 160232890,
+      "fecha": "2026-11-30",
+      "importe": 309308.26,
+      "beneficiario": "CASTILLO-ARNEDO, SL",
+      "nif": "B26248971",
+      "convocatoria": "Programa de proyectos de inversión PYME (INP)",
+      "territorio": "LA RIOJA",
+      "organo": "AGENCIA DE DESARROLLO ECONÓMICO DE LA RIOJA",
       "data_kind": "official",
-      "window": "2026-11-26 → 2026-11-29"
+      "window": "2026-11-27 → 2026-11-30"
     },
     {
-      "id": 160154944,
-      "fecha": "2026-11-27",
-      "importe": 157405,
-      "beneficiario": "FUNDACION GRUPO CAJAMAR",
-      "nif": "G67733188",
-      "convocatoria": "Resolución de 10 de diciembre de 2025 de la Presidencia del CDTI E.P.E., por la que se aprueba la convocatoria para el año 2025 de ayudas destinadas a Ecosistemas de Innovación y Transferencia.",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
-      "data_kind": "official",
-      "window": "2026-11-26 → 2026-11-29"
-    },
-    {
-      "id": 160154915,
-      "fecha": "2026-11-27",
-      "importe": 156445,
-      "beneficiario": "Q9150016E UNIVERSIDAD PABLO DE OLAVIDE",
+      "id": 160230349,
+      "fecha": "2026-11-30",
+      "importe": 134615,
+      "beneficiario": "Q9350003A UNIVERSITAT ROVIRA I VIRGILI",
       "nif": null,
-      "convocatoria": "Resolución de 10 de diciembre de 2025 de la Presidencia del CDTI E.P.E., por la que se aprueba la convocatoria para el año 2025 de ayudas destinadas a Ecosistemas de Innovación y Transferencia.",
+      "convocatoria": "Resolución de 29 de octubre de 2025 de la Presidencia de la Agencia Estatal de Investigación, por la que se aprueba la convocatoria 2025 de «Proyectos de Generación de Conocimiento» y actuaciones para la formación de personal investigador predoctoral.",
       "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
+      "organo": "AGENCIA ESTATAL DE INVESTIGACIÓN",
       "data_kind": "official",
-      "window": "2026-11-26 → 2026-11-29"
+      "window": "2026-11-27 → 2026-11-30"
     },
     {
-      "id": 160154936,
-      "fecha": "2026-11-27",
-      "importe": 155060.4,
-      "beneficiario": "Q1800771F FUNDACION PUBLICA ANDALUZA PARQUE TECNOLOGICO CIENCIAS DE LA SALUD DE GRANADA",
+      "id": 160230348,
+      "fecha": "2026-11-30",
+      "importe": 134615,
+      "beneficiario": "Q9350003A UNIVERSITAT ROVIRA I VIRGILI",
       "nif": null,
-      "convocatoria": "Resolución de 10 de diciembre de 2025 de la Presidencia del CDTI E.P.E., por la que se aprueba la convocatoria para el año 2025 de ayudas destinadas a Ecosistemas de Innovación y Transferencia.",
+      "convocatoria": "Resolución de 29 de octubre de 2025 de la Presidencia de la Agencia Estatal de Investigación, por la que se aprueba la convocatoria 2025 de «Proyectos de Generación de Conocimiento» y actuaciones para la formación de personal investigador predoctoral.",
       "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
+      "organo": "AGENCIA ESTATAL DE INVESTIGACIÓN",
       "data_kind": "official",
-      "window": "2026-11-26 → 2026-11-29"
+      "window": "2026-11-27 → 2026-11-30"
     },
     {
-      "id": 160154937,
-      "fecha": "2026-11-27",
-      "importe": 138680.4,
-      "beneficiario": "ASOCIACION BIOGA-CLUSTER TECNOLOXICO EMPRESARIAL DE CIENCIAS DA VIDA",
-      "nif": "G70259312",
-      "convocatoria": "Resolución de 10 de diciembre de 2025 de la Presidencia del CDTI E.P.E., por la que se aprueba la convocatoria para el año 2025 de ayudas destinadas a Ecosistemas de Innovación y Transferencia.",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
-      "data_kind": "official",
-      "window": "2026-11-26 → 2026-11-29"
-    },
-    {
-      "id": 160154948,
-      "fecha": "2026-11-27",
-      "importe": 134439.3,
-      "beneficiario": "P3100600J AYUNTAMIENTO DE ABLITAS",
+      "id": 160230347,
+      "fecha": "2026-11-30",
+      "importe": 134615,
+      "beneficiario": "Q9350003A UNIVERSITAT ROVIRA I VIRGILI",
       "nif": null,
-      "convocatoria": "Subvenciones para la realización de Talleres de formación y empleo 2026",
-      "territorio": "COMUNIDAD FORAL DE NAVARRA",
-      "organo": "SERVICIO NAVARRO DE EMPLEO - NAFAR LANSARE",
-      "data_kind": "official",
-      "window": "2026-11-26 → 2026-11-29"
-    },
-    {
-      "id": 160154927,
-      "fecha": "2026-11-27",
-      "importe": 127413,
-      "beneficiario": "FUNDACION GRUPO CAJAMAR",
-      "nif": "G67733188",
-      "convocatoria": "Resolución de 10 de diciembre de 2025 de la Presidencia del CDTI E.P.E., por la que se aprueba la convocatoria para el año 2025 de ayudas destinadas a Ecosistemas de Innovación y Transferencia.",
+      "convocatoria": "Resolución de 29 de octubre de 2025 de la Presidencia de la Agencia Estatal de Investigación, por la que se aprueba la convocatoria 2025 de «Proyectos de Generación de Conocimiento» y actuaciones para la formación de personal investigador predoctoral.",
       "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
+      "organo": "AGENCIA ESTATAL DE INVESTIGACIÓN",
       "data_kind": "official",
-      "window": "2026-11-26 → 2026-11-29"
+      "window": "2026-11-27 → 2026-11-30"
     },
     {
-      "id": 160154950,
-      "fecha": "2026-11-27",
-      "importe": 121700.47,
-      "beneficiario": "P7105106D MANCOMUNIDAD ANDIA",
+      "id": 160230346,
+      "fecha": "2026-11-30",
+      "importe": 134615,
+      "beneficiario": "Q9350003A UNIVERSITAT ROVIRA I VIRGILI",
       "nif": null,
-      "convocatoria": "Subvenciones para la realización de Talleres de formación y empleo 2026",
-      "territorio": "COMUNIDAD FORAL DE NAVARRA",
-      "organo": "SERVICIO NAVARRO DE EMPLEO - NAFAR LANSARE",
-      "data_kind": "official",
-      "window": "2026-11-26 → 2026-11-29"
-    },
-    {
-      "id": 160154928,
-      "fecha": "2026-11-27",
-      "importe": 121092,
-      "beneficiario": "FUNDACION  PARA LAS TECNOLOGIAS AUXILIARES DE LA AGRICULTURA",
-      "nif": "G04377511",
-      "convocatoria": "Resolución de 10 de diciembre de 2025 de la Presidencia del CDTI E.P.E., por la que se aprueba la convocatoria para el año 2025 de ayudas destinadas a Ecosistemas de Innovación y Transferencia.",
+      "convocatoria": "Resolución de 29 de octubre de 2025 de la Presidencia de la Agencia Estatal de Investigación, por la que se aprueba la convocatoria 2025 de «Proyectos de Generación de Conocimiento» y actuaciones para la formación de personal investigador predoctoral.",
       "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
+      "organo": "AGENCIA ESTATAL DE INVESTIGACIÓN",
       "data_kind": "official",
-      "window": "2026-11-26 → 2026-11-29"
+      "window": "2026-11-27 → 2026-11-30"
     },
     {
-      "id": 160154931,
-      "fecha": "2026-11-27",
-      "importe": 116829.4,
-      "beneficiario": "ASOCIACION DE ORGANIZACIONES DE PRODUCTORES DE FRUTAS Y HORTALIZAS DE ALMERIA",
-      "nif": "G04010013",
-      "convocatoria": "Resolución de 10 de diciembre de 2025 de la Presidencia del CDTI E.P.E., por la que se aprueba la convocatoria para el año 2025 de ayudas destinadas a Ecosistemas de Innovación y Transferencia.",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
-      "data_kind": "official",
-      "window": "2026-11-26 → 2026-11-29"
-    },
-    {
-      "id": 160154949,
-      "fecha": "2026-11-27",
-      "importe": 110305.69,
-      "beneficiario": "P3106300A AYUNTAMIENTO DE CADREITA",
+      "id": 160230345,
+      "fecha": "2026-11-30",
+      "importe": 134615,
+      "beneficiario": "Q9350003A UNIVERSITAT ROVIRA I VIRGILI",
       "nif": null,
-      "convocatoria": "Subvenciones para la realización de Talleres de formación y empleo 2026",
-      "territorio": "COMUNIDAD FORAL DE NAVARRA",
-      "organo": "SERVICIO NAVARRO DE EMPLEO - NAFAR LANSARE",
-      "data_kind": "official",
-      "window": "2026-11-26 → 2026-11-29"
-    },
-    {
-      "id": 160154913,
-      "fecha": "2026-11-27",
-      "importe": 104876,
-      "beneficiario": "ASOCIACION SERRANIAS VIVAS AGRO-CULTURA REGENERATIVA DEL SUR",
-      "nif": "G75401109",
-      "convocatoria": "Resolución de 10 de diciembre de 2025 de la Presidencia del CDTI E.P.E., por la que se aprueba la convocatoria para el año 2025 de ayudas destinadas a Ecosistemas de Innovación y Transferencia.",
+      "convocatoria": "Resolución de 29 de octubre de 2025 de la Presidencia de la Agencia Estatal de Investigación, por la que se aprueba la convocatoria 2025 de «Proyectos de Generación de Conocimiento» y actuaciones para la formación de personal investigador predoctoral.",
       "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
+      "organo": "AGENCIA ESTATAL DE INVESTIGACIÓN",
       "data_kind": "official",
-      "window": "2026-11-26 → 2026-11-29"
+      "window": "2026-11-27 → 2026-11-30"
     },
     {
-      "id": 160154900,
-      "fecha": "2026-11-27",
-      "importe": 102928,
-      "beneficiario": "FUNDACION IDENER",
-      "nif": "G90420332",
-      "convocatoria": "Resolución de 10 de diciembre de 2025 de la Presidencia del CDTI E.P.E., por la que se aprueba la convocatoria para el año 2025 de ayudas destinadas a Ecosistemas de Innovación y Transferencia.",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
-      "data_kind": "official",
-      "window": "2026-11-26 → 2026-11-29"
-    },
-    {
-      "id": 160154897,
-      "fecha": "2026-11-27",
-      "importe": 96965,
-      "beneficiario": "Q1418001B UNIVERSIDAD DE CORDOBA",
+      "id": 160230344,
+      "fecha": "2026-11-30",
+      "importe": 134615,
+      "beneficiario": "Q9350003A UNIVERSITAT ROVIRA I VIRGILI",
       "nif": null,
-      "convocatoria": "Resolución de 10 de diciembre de 2025 de la Presidencia del CDTI E.P.E., por la que se aprueba la convocatoria para el año 2025 de ayudas destinadas a Ecosistemas de Innovación y Transferencia.",
+      "convocatoria": "Resolución de 29 de octubre de 2025 de la Presidencia de la Agencia Estatal de Investigación, por la que se aprueba la convocatoria 2025 de «Proyectos de Generación de Conocimiento» y actuaciones para la formación de personal investigador predoctoral.",
       "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
+      "organo": "AGENCIA ESTATAL DE INVESTIGACIÓN",
       "data_kind": "official",
-      "window": "2026-11-26 → 2026-11-29"
+      "window": "2026-11-27 → 2026-11-30"
     },
     {
-      "id": 160154914,
-      "fecha": "2026-11-27",
-      "importe": 96834,
-      "beneficiario": "NATURALES DEL HIERRO S COOP AND",
-      "nif": "F13698253",
-      "convocatoria": "Resolución de 10 de diciembre de 2025 de la Presidencia del CDTI E.P.E., por la que se aprueba la convocatoria para el año 2025 de ayudas destinadas a Ecosistemas de Innovación y Transferencia.",
+      "id": 160230343,
+      "fecha": "2026-11-30",
+      "importe": 134615,
+      "beneficiario": "Q9350003A UNIVERSITAT ROVIRA I VIRGILI",
+      "nif": null,
+      "convocatoria": "Resolución de 29 de octubre de 2025 de la Presidencia de la Agencia Estatal de Investigación, por la que se aprueba la convocatoria 2025 de «Proyectos de Generación de Conocimiento» y actuaciones para la formación de personal investigador predoctoral.",
       "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
+      "organo": "AGENCIA ESTATAL DE INVESTIGACIÓN",
       "data_kind": "official",
-      "window": "2026-11-26 → 2026-11-29"
+      "window": "2026-11-27 → 2026-11-30"
+    },
+    {
+      "id": 160230342,
+      "fecha": "2026-11-30",
+      "importe": 134615,
+      "beneficiario": "Q9350003A UNIVERSITAT ROVIRA I VIRGILI",
+      "nif": null,
+      "convocatoria": "Resolución de 29 de octubre de 2025 de la Presidencia de la Agencia Estatal de Investigación, por la que se aprueba la convocatoria 2025 de «Proyectos de Generación de Conocimiento» y actuaciones para la formación de personal investigador predoctoral.",
+      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+      "organo": "AGENCIA ESTATAL DE INVESTIGACIÓN",
+      "data_kind": "official",
+      "window": "2026-11-27 → 2026-11-30"
+    },
+    {
+      "id": 160230341,
+      "fecha": "2026-11-30",
+      "importe": 134615,
+      "beneficiario": "Q9350003A UNIVERSITAT ROVIRA I VIRGILI",
+      "nif": null,
+      "convocatoria": "Resolución de 29 de octubre de 2025 de la Presidencia de la Agencia Estatal de Investigación, por la que se aprueba la convocatoria 2025 de «Proyectos de Generación de Conocimiento» y actuaciones para la formación de personal investigador predoctoral.",
+      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+      "organo": "AGENCIA ESTATAL DE INVESTIGACIÓN",
+      "data_kind": "official",
+      "window": "2026-11-27 → 2026-11-30"
+    },
+    {
+      "id": 160230340,
+      "fecha": "2026-11-30",
+      "importe": 134615,
+      "beneficiario": "Q9350003A UNIVERSITAT ROVIRA I VIRGILI",
+      "nif": null,
+      "convocatoria": "Resolución de 29 de octubre de 2025 de la Presidencia de la Agencia Estatal de Investigación, por la que se aprueba la convocatoria 2025 de «Proyectos de Generación de Conocimiento» y actuaciones para la formación de personal investigador predoctoral.",
+      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+      "organo": "AGENCIA ESTATAL DE INVESTIGACIÓN",
+      "data_kind": "official",
+      "window": "2026-11-27 → 2026-11-30"
+    },
+    {
+      "id": 160230339,
+      "fecha": "2026-11-30",
+      "importe": 134615,
+      "beneficiario": "Q9350003A UNIVERSITAT ROVIRA I VIRGILI",
+      "nif": null,
+      "convocatoria": "Resolución de 29 de octubre de 2025 de la Presidencia de la Agencia Estatal de Investigación, por la que se aprueba la convocatoria 2025 de «Proyectos de Generación de Conocimiento» y actuaciones para la formación de personal investigador predoctoral.",
+      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+      "organo": "AGENCIA ESTATAL DE INVESTIGACIÓN",
+      "data_kind": "official",
+      "window": "2026-11-27 → 2026-11-30"
+    },
+    {
+      "id": 160230338,
+      "fecha": "2026-11-30",
+      "importe": 134615,
+      "beneficiario": "FUNDACION PRIV. DE CATALUÑA PARA LA UNIVERSIDAD RAMON LLULL",
+      "nif": "G59069740",
+      "convocatoria": "Resolución de 29 de octubre de 2025 de la Presidencia de la Agencia Estatal de Investigación, por la que se aprueba la convocatoria 2025 de «Proyectos de Generación de Conocimiento» y actuaciones para la formación de personal investigador predoctoral.",
+      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+      "organo": "AGENCIA ESTATAL DE INVESTIGACIÓN",
+      "data_kind": "official",
+      "window": "2026-11-27 → 2026-11-30"
+    },
+    {
+      "id": 160230337,
+      "fecha": "2026-11-30",
+      "importe": 134615,
+      "beneficiario": "FUNDACION PRIV. DE CATALUÑA PARA LA UNIVERSIDAD RAMON LLULL",
+      "nif": "G59069740",
+      "convocatoria": "Resolución de 29 de octubre de 2025 de la Presidencia de la Agencia Estatal de Investigación, por la que se aprueba la convocatoria 2025 de «Proyectos de Generación de Conocimiento» y actuaciones para la formación de personal investigador predoctoral.",
+      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+      "organo": "AGENCIA ESTATAL DE INVESTIGACIÓN",
+      "data_kind": "official",
+      "window": "2026-11-27 → 2026-11-30"
+    },
+    {
+      "id": 160230336,
+      "fecha": "2026-11-30",
+      "importe": 134615,
+      "beneficiario": "Q5850017D UNIVERSITAT POMPEU FABRA CCT",
+      "nif": null,
+      "convocatoria": "Resolución de 29 de octubre de 2025 de la Presidencia de la Agencia Estatal de Investigación, por la que se aprueba la convocatoria 2025 de «Proyectos de Generación de Conocimiento» y actuaciones para la formación de personal investigador predoctoral.",
+      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+      "organo": "AGENCIA ESTATAL DE INVESTIGACIÓN",
+      "data_kind": "official",
+      "window": "2026-11-27 → 2026-11-30"
     }
   ],
   "top_contracts": [
-    {
-      "folder": "CONTR 2026 0000103905",
-      "title": "0001281/2025 servicio de terapias respiratorias domiciliarias a los pacientes beneficiarios del servicio andaluz de salud de los centros sanitarios agrupados en la central provincial de compras de cádiz, mediante procedimiento abierto y presentación electrónica de ofertas.",
-      "organo": "Servicio Andaluz de Salud",
-      "importe": 34502081.25,
-      "source_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=976812",
-      "data_kind": "official_sample"
-    },
     {
       "folder": "A/SUM-009727/2026",
       "title": "Suministro de 11 unidades de autoescalera automática (AEA) con destino al cuerpo de bomberos de la Comunidad de Madrid",
@@ -250,11 +242,11 @@
       "data_kind": "official_sample"
     },
     {
-      "folder": "CONTR 2026 0000273351",
-      "title": "0000496/2026 acuerdo marco con varias empresas, por el que se fijan las condiciones para la contratación del servicio de asistencia complementaria para estancias médicas de pacientes pluripatológicos y para pacientes con necesidad de cuidados paliativos, usuarios del servicio andaluz de salud, en centros sanitarios y servicios privados de cádiz, mediante procedimiento abierto y presentación electrónica de ofertas. exped 496/2026.",
-      "organo": "Servicio Andaluz de Salud",
-      "importe": 9461500.0,
-      "source_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=981793",
+      "folder": "903249/26",
+      "title": "Reparto de títulos sociales de la AMB.",
+      "organo": "Àrea Metropolitana de Barcelona",
+      "importe": 4247930.67,
+      "source_url": "https://contractaciopublica.cat/ca/detall-publicacio/480d2a08-4fca-41bc-9bbe-022ea6ece9c8/300953044",
       "data_kind": "official_sample"
     },
     {
@@ -266,11 +258,11 @@
       "data_kind": "official_sample"
     },
     {
-      "folder": "CONTR 2025 0000739902",
-      "title": "0001123/2025 suministro de material de prótesis osteoarticulares de cadera (subgrupo 04.06), con disponibilidad de uso de determinado instrumental y equipamiento necesarios para su implantación con destino a los centros sanitarios de la provincia de cádiz",
-      "organo": "Servicio Andaluz de Salud",
-      "importe": 3299372.74,
-      "source_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=936288",
+      "folder": "3170_18-2026",
+      "title": "Reforma, Mejora y Adaptación de la Residencia Fco Joaquin Iriarte de Elizondo (Fase 2)",
+      "organo": "Pleno del Ayuntamiento de Baztan",
+      "importe": 3678397.93,
+      "source_url": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=261129122517CBECD4CB",
       "data_kind": "official_sample"
     },
     {
@@ -282,27 +274,19 @@
       "data_kind": "official_sample"
     },
     {
-      "folder": "A/SUM-033420/2024",
-      "title": "Suministro de material y puesta a disposición del equipamiento necesario para realizar las técnicas analíticas de citologías ginecológicas en medio líquido por filtración para los Centros dependientes de la Gerencia Asistencial de Atención Primaria del Servicio Madrileño de la Salud, para la detección precoz del cáncer de cérvix de la Comunidad de Madrid",
-      "organo": "Gerencia Asistencial de Atención Primaria",
-      "importe": 2581070.0,
-      "source_url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-material-puesta-disposicion-equipamiento-necesario-realizar-tecnicas",
+      "folder": "2026.08",
+      "title": "Servicios de captación y /o grabación audiovisual con unidades móviles de televisión",
+      "organo": "Grupo Euskal Irrati Telebista-Director/a General de EITB",
+      "importe": 2547673.0,
+      "source_url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso733156/es_doc/index.html",
       "data_kind": "official_sample"
     },
     {
-      "folder": "CONTR 2026 0000249975",
-      "title": "0000527/2026 suministro, instalación y puesta en servicio de equipamientos médicospara los centros adscritos a la central provincial de compras de cádiz perteneciente al servicio andaluz de salud, mediante procedimiento abierto y con presentación electrónica de ofertas sujeto a regulación armonizada.",
-      "organo": "Servicio Andaluz de Salud",
-      "importe": 2245400.98,
-      "source_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=982588",
-      "data_kind": "official_sample"
-    },
-    {
-      "folder": "ICFO-2026-050",
-      "title": "ICFO-2026-050 Subministrament, instal·lació i posada en funcionament d’un Wafer Bonding Line per a l’ICFO, finançat pel programa FEDER Catalunya 2021‐2027.",
-      "organo": "ICFO - Institut de Ciències Fotòniques",
-      "importe": 2185000.0,
-      "source_url": "https://contractaciopublica.cat/ca/detall-publicacio/5a64ab14-19bb-411c-9e3c-e41686def126/300954427",
+      "folder": "2026AKN20006",
+      "title": "Control de accesos, socorrismo, servicio de impartición de actividades físicas, coordinación y dirección de programas,\nactividades y servicios, asesoramiento a la dirección técnica del Servicio Municipal de Actividad Física y deportes, servicio\nde orientación a la actividad física y servicios administrativos en las instalaciones deportivas municipales del\nAyuntamiento.",
+      "organo": "Ayuntamiento de Andoain-Pleno Municipal",
+      "importe": 2007918.24,
+      "source_url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso767376/es_doc/index.html",
       "data_kind": "official_sample"
     },
     {
@@ -314,11 +298,11 @@
       "data_kind": "official_sample"
     },
     {
-      "folder": "CONTR 2026 0000344380",
-      "title": "0000743/2026 contratación mixta, que comprende por una parte las concesiones del servicio de cafeterías, y del servicio de instalación y explotación de máquinas expendedoras de sólidos y líquidos, y por otra, el servicio de manutención del personal autorizado, todo ello para el hospital de punta de europa de algeciras.",
-      "organo": "Servicio Andaluz de Salud",
-      "importe": 1242600.0,
-      "source_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1014281",
+      "folder": "3170_17-2026",
+      "title": "Obra de pavimentación y renovación de redes en Ziga T.M. de Baztan",
+      "organo": "Pleno del Ayuntamiento de Baztan",
+      "importe": 1151617.09,
+      "source_url": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=26112908431563486D31",
       "data_kind": "official_sample"
     },
     {
@@ -346,11 +330,27 @@
       "data_kind": "official_sample"
     },
     {
-      "folder": "CPM-2027-8",
-      "title": "Concessió servei varador i reparació d'embarcacions",
-      "organo": "Consorci Port de Mataró",
-      "importe": 800000.0,
-      "source_url": "https://contractaciopublica.cat/ca/detall-publicacio/5ad42212-3fb0-4d83-9d80-397c4c60bbb3/300954363",
+      "folder": "P10036053",
+      "title": "Ejecución de revisión P3 de 8 tramvías de la serie 400 y material de parque",
+      "organo": "Eusko Trenbideak Ferrocarriles Vascos, S.A.-Órgano de Contratación de EuskoTrenbideak FFCC Vascos, S.A.U.",
+      "importe": 762000.0,
+      "source_url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso738070/es_doc/index.html",
+      "data_kind": "official_sample"
+    },
+    {
+      "folder": "2025/02209",
+      "title": "Obras de derribo del edificio del actual mercado para la ejecución del nuevo Centro de Salud de Elgoibar",
+      "organo": "OSAKIDETZA - Servicio Vasco de Salud -Director General",
+      "importe": 709678.75,
+      "source_url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/exposakisap2025002209/es_doc/index.html",
+      "data_kind": "official_sample"
+    },
+    {
+      "folder": "40/26 PAS",
+      "title": "Refuerzo de la subestructura de fachada para mejorar la fijación del revestimiento de paneles composite y sustitución de la cubierta de fibrocemento de la Facultad de Economía y Empresa de Gipuzkoa de la EHU",
+      "organo": "UPV/EHU - Universidad del País Vasco-La Gerente de la UPV/EHU",
+      "importe": 572997.33,
+      "source_url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso731887/es_doc/index.html",
       "data_kind": "official_sample"
     }
   ],
