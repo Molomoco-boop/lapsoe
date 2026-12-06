@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:04:03.023572Z",
+  "generated_at": "2026-12-06T14:13:46.880699Z",
   "generated_by": "github-actions",
   "architecture": {
     "homepage": "cached_highlights_on_github",
@@ -7,13 +7,13 @@
     "hosting_note": "PC apagado OK: Pages + Worker + caché en GitHub."
   },
   "bdns_totals": {
-    "convocatorias_total": 669643,
-    "concesiones_total": 32678015,
+    "convocatorias_total": 669660,
+    "concesiones_total": 32709653,
     "provenance": "BDNS API totalElements",
     "data_kind": "official"
   },
   "placsp_meta": {
-    "feed_updated": "2026-12-05T03:00:27.175+01:00",
+    "feed_updated": "2026-12-06T03:00:29.072+01:00",
     "entries_sampled": 80,
     "provenance": "PLACSP Atom sindicacion_1044",
     "data_kind": "official_sample"
@@ -22,7 +22,7 @@
     {
       "id": "bdns-universe",
       "eyebrow": "Universo BDNS · oficial",
-      "value_num": 32678015,
+      "value_num": 32709653,
       "value_kind": "number",
       "title": "concesiones de ayudas registradas",
       "note": "Metadato oficial totalElements",
@@ -61,7 +61,19 @@
       "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
       "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
       "data_kind": "official",
-      "window": "2026-12-02 → 2026-12-05"
+      "window": "2026-12-03 → 2026-12-06"
+    },
+    {
+      "id": 160727854,
+      "fecha": "2026-12-04",
+      "importe": 900000,
+      "beneficiario": "F.BARCELONA MOBILE WORLD CAPITAL F. F.BARCELONA MOBILE WORLD CAPITAL F.",
+      "nif": "G65760431",
+      "convocatoria": "Subvención sin concurrencia para lel proyecto Connect Health MWC27",
+      "territorio": "CATALUÑA",
+      "organo": "DEPARTAMENT D'ECONOMIA I FINANCES",
+      "data_kind": "official",
+      "window": "2026-12-03 → 2026-12-06"
     },
     {
       "id": 160627284,
@@ -73,7 +85,7 @@
       "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
       "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
       "data_kind": "official",
-      "window": "2026-12-02 → 2026-12-05"
+      "window": "2026-12-03 → 2026-12-06"
     },
     {
       "id": 160627278,
@@ -85,7 +97,7 @@
       "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
       "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
       "data_kind": "official",
-      "window": "2026-12-02 → 2026-12-05"
+      "window": "2026-12-03 → 2026-12-06"
     },
     {
       "id": 160627274,
@@ -97,7 +109,7 @@
       "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
       "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
       "data_kind": "official",
-      "window": "2026-12-02 → 2026-12-05"
+      "window": "2026-12-03 → 2026-12-06"
     },
     {
       "id": 160627270,
@@ -109,7 +121,7 @@
       "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
       "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
       "data_kind": "official",
-      "window": "2026-12-02 → 2026-12-05"
+      "window": "2026-12-03 → 2026-12-06"
     },
     {
       "id": 160627261,
@@ -121,7 +133,7 @@
       "territorio": "CASTILLA-LA MANCHA",
       "organo": "DIRECCIÓN GENERAL FORMACIÓN PROFESIONAL EN EL ÁMBITO LABORAL",
       "data_kind": "official",
-      "window": "2026-12-02 → 2026-12-05"
+      "window": "2026-12-03 → 2026-12-06"
     },
     {
       "id": 160627283,
@@ -133,7 +145,7 @@
       "territorio": "CASTILLA-LA MANCHA",
       "organo": "DIRECCIÓN GENERAL FORMACIÓN PROFESIONAL EN EL ÁMBITO LABORAL",
       "data_kind": "official",
-      "window": "2026-12-02 → 2026-12-05"
+      "window": "2026-12-03 → 2026-12-06"
     },
     {
       "id": 160627280,
@@ -145,7 +157,7 @@
       "territorio": "CASTILLA-LA MANCHA",
       "organo": "DIRECCIÓN GENERAL FORMACIÓN PROFESIONAL EN EL ÁMBITO LABORAL",
       "data_kind": "official",
-      "window": "2026-12-02 → 2026-12-05"
+      "window": "2026-12-03 → 2026-12-06"
     },
     {
       "id": 160627279,
@@ -157,7 +169,7 @@
       "territorio": "CASTILLA-LA MANCHA",
       "organo": "DIRECCIÓN GENERAL FORMACIÓN PROFESIONAL EN EL ÁMBITO LABORAL",
       "data_kind": "official",
-      "window": "2026-12-02 → 2026-12-05"
+      "window": "2026-12-03 → 2026-12-06"
     },
     {
       "id": 160627277,
@@ -169,7 +181,7 @@
       "territorio": "CASTILLA-LA MANCHA",
       "organo": "DIRECCIÓN GENERAL FORMACIÓN PROFESIONAL EN EL ÁMBITO LABORAL",
       "data_kind": "official",
-      "window": "2026-12-02 → 2026-12-05"
+      "window": "2026-12-03 → 2026-12-06"
     },
     {
       "id": 160627276,
@@ -181,7 +193,7 @@
       "territorio": "CASTILLA-LA MANCHA",
       "organo": "DIRECCIÓN GENERAL FORMACIÓN PROFESIONAL EN EL ÁMBITO LABORAL",
       "data_kind": "official",
-      "window": "2026-12-02 → 2026-12-05"
+      "window": "2026-12-03 → 2026-12-06"
     },
     {
       "id": 160627273,
@@ -193,7 +205,7 @@
       "territorio": "CASTILLA-LA MANCHA",
       "organo": "DIRECCIÓN GENERAL FORMACIÓN PROFESIONAL EN EL ÁMBITO LABORAL",
       "data_kind": "official",
-      "window": "2026-12-02 → 2026-12-05"
+      "window": "2026-12-03 → 2026-12-06"
     },
     {
       "id": 160627269,
@@ -205,7 +217,7 @@
       "territorio": "CASTILLA-LA MANCHA",
       "organo": "DIRECCIÓN GENERAL FORMACIÓN PROFESIONAL EN EL ÁMBITO LABORAL",
       "data_kind": "official",
-      "window": "2026-12-02 → 2026-12-05"
+      "window": "2026-12-03 → 2026-12-06"
     },
     {
       "id": 160596575,
@@ -217,19 +229,7 @@
       "territorio": "COMUNIDAD DE MADRID",
       "organo": "CONSEJERÍA DE CULTURA, TURISMO Y DEPORTE",
       "data_kind": "official",
-      "window": "2026-12-02 → 2026-12-05"
-    },
-    {
-      "id": 160596570,
-      "fecha": "2026-12-04",
-      "importe": 28963.32,
-      "beneficiario": "P2806500A AYTO DE GETAFE",
-      "nif": null,
-      "convocatoria": "Convocatoria subv. a munic. por act. deport. edad escolar (femenina)",
-      "territorio": "COMUNIDAD DE MADRID",
-      "organo": "CONSEJERÍA DE CULTURA, TURISMO Y DEPORTE",
-      "data_kind": "official",
-      "window": "2026-12-02 → 2026-12-05"
+      "window": "2026-12-03 → 2026-12-06"
     }
   ],
   "top_contracts": [
