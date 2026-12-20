@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T10:30:31.893576Z",
+  "generated_at": "2026-12-20T10:37:43.882260Z",
   "generated_by": "github-actions",
   "architecture": {
     "homepage": "cached_highlights_on_github",
@@ -7,13 +7,13 @@
     "hosting_note": "PC apagado OK: Pages + Worker + caché en GitHub."
   },
   "bdns_totals": {
-    "convocatorias_total": 672637,
-    "concesiones_total": 33022822,
+    "convocatorias_total": 672643,
+    "concesiones_total": 33036529,
     "provenance": "BDNS API totalElements",
     "data_kind": "official"
   },
   "placsp_meta": {
-    "feed_updated": "2026-12-19T03:01:12.419+01:00",
+    "feed_updated": "2026-12-20T03:00:29.347+01:00",
     "entries_sampled": 80,
     "provenance": "PLACSP Atom sindicacion_1044",
     "data_kind": "official_sample"
@@ -22,7 +22,7 @@
     {
       "id": "bdns-universe",
       "eyebrow": "Universo BDNS · oficial",
-      "value_num": 33022822,
+      "value_num": 33036529,
       "value_kind": "number",
       "title": "concesiones de ayudas registradas",
       "note": "Metadato oficial totalElements",
@@ -42,10 +42,10 @@
     {
       "id": "top-contract-feed",
       "eyebrow": "Contrato top · feed PLACSP",
-      "value_num": 74665500.0,
+      "value_num": 57310857.72,
       "value_kind": "euro",
       "title": "Servicio Andaluz de Salud",
-      "note": "0000557/2025 contratación del servicio de asistencia sanitaria mediante hemodiálisis en régimen ambulatorio en centros d",
+      "note": "0001140/2025 servicio de asistencia sanitaria complementaria de realización de pruebas diagnósticas a usuarios del servi",
       "href": "/contratos",
       "data_kind": "official_sample"
     }
@@ -61,31 +61,7 @@
       "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
       "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
       "data_kind": "official",
-      "window": "2026-12-16 → 2026-12-19"
-    },
-    {
-      "id": 161091674,
-      "fecha": "2026-12-18",
-      "importe": 4034661.85,
-      "beneficiario": "HIPRA SCIENTIFIC SLU",
-      "nif": "B55112056",
-      "convocatoria": "AYUDAS DEL CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN, E.P.E. PARA LA FINANCIACIÓN DE PROYECTOS DE  I+D (2026)",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
-      "data_kind": "official",
-      "window": "2026-12-16 → 2026-12-19"
-    },
-    {
-      "id": 161091564,
-      "fecha": "2026-12-18",
-      "importe": 3553811.25,
-      "beneficiario": "POSTRES Y DULCES REINA SL",
-      "nif": "B30246607",
-      "convocatoria": "AYUDAS DEL CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN, E.P.E. A LA INVERSIÓN PARA POTENCIA EL CRECIMIENTO DE EMPRESAS INNOVADORAS (2026)",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
-      "data_kind": "official",
-      "window": "2026-12-16 → 2026-12-19"
+      "window": "2026-12-17 → 2026-12-20"
     },
     {
       "id": 161091694,
@@ -97,67 +73,7 @@
       "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
       "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
       "data_kind": "official",
-      "window": "2026-12-16 → 2026-12-19"
-    },
-    {
-      "id": 161091675,
-      "fecha": "2026-12-18",
-      "importe": 3170482.45,
-      "beneficiario": "ALMIRALL SA",
-      "nif": "A58869389",
-      "convocatoria": "AYUDAS DEL CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN, E.P.E. PARA LA FINANCIACIÓN DE PROYECTOS DE  I+D (2026)",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
-      "data_kind": "official",
-      "window": "2026-12-16 → 2026-12-19"
-    },
-    {
-      "id": 161091642,
-      "fecha": "2026-12-18",
-      "importe": 2695638.52,
-      "beneficiario": "ESTEYCO, S.A.P.",
-      "nif": "A28344083",
-      "convocatoria": "AYUDAS DEL CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN, E.P.E. PARA LA FINANCIACIÓN DE PROYECTOS DE  I+D (2026)",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
-      "data_kind": "official",
-      "window": "2026-12-16 → 2026-12-19"
-    },
-    {
-      "id": 161091676,
-      "fecha": "2026-12-18",
-      "importe": 2686009.85,
-      "beneficiario": "NORDEX CONCRETE TOWERS SL",
-      "nif": "B23844251",
-      "convocatoria": "AYUDAS DEL CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN, E.P.E. PARA LA FINANCIACIÓN DE PROYECTOS DE  I+D (2026)",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
-      "data_kind": "official",
-      "window": "2026-12-16 → 2026-12-19"
-    },
-    {
-      "id": 161091659,
-      "fecha": "2026-12-18",
-      "importe": 2377725.4,
-      "beneficiario": "COSENTINO RESEARCH AND DEVELOPMENT SL",
-      "nif": "B04714093",
-      "convocatoria": "AYUDAS DEL CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN, E.P.E. PARA LA FINANCIACIÓN DE PROYECTOS DE  I+D (2026)",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
-      "data_kind": "official",
-      "window": "2026-12-16 → 2026-12-19"
-    },
-    {
-      "id": 161091577,
-      "fecha": "2026-12-18",
-      "importe": 1550930.81,
-      "beneficiario": "INDUSTRIA NAVARRA DE MECANIZADOS PESADOS SL",
-      "nif": "B31889652",
-      "convocatoria": "AYUDAS DEL CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN, E.P.E. PARA LA FINANCIACIÓN DE AYUDAS A LA INNOVACIÓN  (LIC 2026)",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
-      "data_kind": "official",
-      "window": "2026-12-16 → 2026-12-19"
+      "window": "2026-12-17 → 2026-12-20"
     },
     {
       "id": 161091699,
@@ -169,19 +85,7 @@
       "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
       "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
       "data_kind": "official",
-      "window": "2026-12-16 → 2026-12-19"
-    },
-    {
-      "id": 161091629,
-      "fecha": "2026-12-18",
-      "importe": 1365553.05,
-      "beneficiario": "IZERTIS SOCIEDAD ANONIMA",
-      "nif": "A33845009",
-      "convocatoria": "AYUDAS DEL CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN, E.P.E. PARA LA FINANCIACIÓN DE PROYECTOS DE  I+D (2026)",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
-      "data_kind": "official",
-      "window": "2026-12-16 → 2026-12-19"
+      "window": "2026-12-17 → 2026-12-20"
     },
     {
       "id": 161091686,
@@ -193,54 +97,142 @@
       "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
       "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
       "data_kind": "official",
-      "window": "2026-12-16 → 2026-12-19"
+      "window": "2026-12-17 → 2026-12-20"
     },
     {
-      "id": 161091657,
+      "id": 161091709,
       "fecha": "2026-12-18",
-      "importe": 1327650.7,
-      "beneficiario": "NBI BEARINGS EUROPE S.A",
-      "nif": "A95214508",
+      "importe": 1080684.2,
+      "beneficiario": "CONTADORES DE AGUA DE ZARAGOZA, S.A.",
+      "nif": "A50096247",
       "convocatoria": "AYUDAS DEL CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN, E.P.E. PARA LA FINANCIACIÓN DE PROYECTOS DE  I+D (2026)",
       "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
       "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
       "data_kind": "official",
-      "window": "2026-12-16 → 2026-12-19"
+      "window": "2026-12-17 → 2026-12-20"
     },
     {
-      "id": 161091580,
+      "id": 161091683,
       "fecha": "2026-12-18",
-      "importe": 1181019.01,
-      "beneficiario": "INSTITUTO TECNOLOGICO DEL EMBALAJE, TRANSPORTE Y LOGISTICA",
-      "nif": "G96308184",
-      "convocatoria": "LÍNEA DE AYUDA A INFRAESTRUCTURAS DE ENSAYO Y EXPERIMENTACIÓN (LIEE)",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
-      "data_kind": "official",
-      "window": "2026-12-16 → 2026-12-19"
-    },
-    {
-      "id": 161091612,
-      "fecha": "2026-12-18",
-      "importe": 1121103.97,
-      "beneficiario": "CIRCUTOR, S.A.",
-      "nif": "A08513178",
+      "importe": 1064705.75,
+      "beneficiario": "LABORATORIOS LICONSA SA",
+      "nif": "A08576134",
       "convocatoria": "AYUDAS DEL CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN, E.P.E. PARA LA FINANCIACIÓN DE PROYECTOS DE  I+D (2026)",
       "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
       "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
       "data_kind": "official",
-      "window": "2026-12-16 → 2026-12-19"
+      "window": "2026-12-17 → 2026-12-20"
+    },
+    {
+      "id": 161091684,
+      "fecha": "2026-12-18",
+      "importe": 916270.87,
+      "beneficiario": "REFRACTORY SOLUTIONS INSERTEC SL",
+      "nif": "B95771234",
+      "convocatoria": "AYUDAS DEL CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN, E.P.E. PARA LA FINANCIACIÓN DE PROYECTOS DE  I+D (2026)",
+      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
+      "data_kind": "official",
+      "window": "2026-12-17 → 2026-12-20"
+    },
+    {
+      "id": 161091711,
+      "fecha": "2026-12-18",
+      "importe": 815642.15,
+      "beneficiario": "SANJO FINEBLANKING BARCELONA SA",
+      "nif": "A08683864",
+      "convocatoria": "AYUDAS DEL CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN, E.P.E. PARA LA FINANCIACIÓN DE PROYECTOS DE  I+D (2026)",
+      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
+      "data_kind": "official",
+      "window": "2026-12-17 → 2026-12-20"
+    },
+    {
+      "id": 161091706,
+      "fecha": "2026-12-18",
+      "importe": 686639.35,
+      "beneficiario": "CONSULTING INFORMATICO DE CANTABRIA, S.L.",
+      "nif": "B39361019",
+      "convocatoria": "AYUDAS DEL CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN, E.P.E. PARA LA FINANCIACIÓN DE PROYECTOS DE  I+D (2026)",
+      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
+      "data_kind": "official",
+      "window": "2026-12-17 → 2026-12-20"
+    },
+    {
+      "id": 161091679,
+      "fecha": "2026-12-18",
+      "importe": 677232.4,
+      "beneficiario": "AZIMUTEL SA",
+      "nif": "A96742671",
+      "convocatoria": "AYUDAS DEL CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN, E.P.E. PARA LA FINANCIACIÓN DE PROYECTOS DE  I+D (2026)",
+      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
+      "data_kind": "official",
+      "window": "2026-12-17 → 2026-12-20"
+    },
+    {
+      "id": 161091731,
+      "fecha": "2026-12-18",
+      "importe": 617331.2,
+      "beneficiario": "AGRAZ, S.A.",
+      "nif": "A06005250",
+      "convocatoria": "AYUDAS DEL CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN, E.P.E. PARA LA FINANCIACIÓN DE PROYECTOS DE  I+D (2026)",
+      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
+      "data_kind": "official",
+      "window": "2026-12-17 → 2026-12-20"
+    },
+    {
+      "id": 161091682,
+      "fecha": "2026-12-18",
+      "importe": 594731.7,
+      "beneficiario": "ALCYON PHOTONICS SL",
+      "nif": "B88034392",
+      "convocatoria": "AYUDAS DEL CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN, E.P.E. PARA LA FINANCIACIÓN DE PROYECTOS DE  I+D (2026)",
+      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
+      "data_kind": "official",
+      "window": "2026-12-17 → 2026-12-20"
+    },
+    {
+      "id": 161091716,
+      "fecha": "2026-12-18",
+      "importe": 585885.61,
+      "beneficiario": "INFARMADE SOCIEDAD LIMITADA",
+      "nif": "B91565424",
+      "convocatoria": "AYUDAS DEL CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN, E.P.E. PARA LA FINANCIACIÓN DE PROYECTOS DE  I+D (2026)",
+      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
+      "data_kind": "official",
+      "window": "2026-12-17 → 2026-12-20"
+    },
+    {
+      "id": 161091680,
+      "fecha": "2026-12-18",
+      "importe": 491631.5,
+      "beneficiario": "FRIDAY SYSTEMS SL",
+      "nif": "B13762562",
+      "convocatoria": "AYUDAS DEL CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN, E.P.E. PARA LA FINANCIACIÓN DE PROYECTOS DE  I+D (2026)",
+      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
+      "data_kind": "official",
+      "window": "2026-12-17 → 2026-12-20"
+    },
+    {
+      "id": 161091689,
+      "fecha": "2026-12-18",
+      "importe": 463845,
+      "beneficiario": "MARTINEZ NIETO, S.A.",
+      "nif": "A30603757",
+      "convocatoria": "AYUDAS DEL CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN, E.P.E. PARA LA FINANCIACIÓN DE PROYECTOS DE  I+D (2026)",
+      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
+      "data_kind": "official",
+      "window": "2026-12-17 → 2026-12-20"
     }
   ],
   "top_contracts": [
-    {
-      "folder": "CONTR 2025 0000540981",
-      "title": "0000557/2025 contratación del servicio de asistencia sanitaria mediante hemodiálisis en régimen ambulatorio en centros de diálisis extrahospitalarios, a pacientes beneficiarios de la asistencia sanitaria prestada por el servicio andaluz de salud (sas) en la provincia de cádiz por procedimiento abierto y contratación electrónica",
-      "organo": "Servicio Andaluz de Salud",
-      "importe": 74665500.0,
-      "source_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=849160",
-      "data_kind": "official_sample"
-    },
     {
       "folder": "CONTR 2025 0000737232",
       "title": "0001140/2025 servicio de asistencia sanitaria complementaria de realización de pruebas diagnósticas a usuarios del servicio andaluz de salud (sas) de la provincia de málaga en centros sanitarios y servicios privados de la provincia de málaga,mediante procedimiento abierto y presentación electrónica de ofertas",
@@ -274,19 +266,11 @@
       "data_kind": "official_sample"
     },
     {
-      "folder": "CONTR 2026 0000028355",
-      "title": "desarrollo de una plataforma innov.de análisis integ. datos espaciales",
-      "organo": "Consejería de Sostenibilidad y Medio Ambiente. Secretaría General de Medio Ambiente y Cambio Climático (En Transición)",
-      "importe": 6411570.19,
-      "source_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1035706",
-      "data_kind": "official_sample"
-    },
-    {
-      "folder": "CONTR 2025 0000734949",
-      "title": "concierto social de 34 plazas de acogimiento res. en almeria para menores",
-      "organo": "Delegación Territorial de Inclusión Social, Juventud, Familias e Igualdad en Almería",
-      "importe": 3576406.75,
-      "source_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=971832",
+      "folder": "CONTR 2026 0000086582",
+      "title": "terminación de las obras fase i de la remodel. integral del p.d. la garza",
+      "organo": "Consejería de Cultura y Deporte. Secretaría General Técnica (En Transición)",
+      "importe": 3358075.76,
+      "source_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=981383",
       "data_kind": "official_sample"
     },
     {
@@ -306,11 +290,11 @@
       "data_kind": "official_sample"
     },
     {
-      "folder": "CONTR 2026 0000429062",
-      "title": "0001169/2026 acuerdo marco, con varias empresas, por el que se fijan las condiciones para la contratación del suministro de tracto sucesivo y por precio unitario del material genérico para higiene y protección: guantes de nitrilo con destino a los centros sanitarios que integran la central provincial de compras de málaga",
-      "organo": "Servicio Andaluz de Salud",
-      "importe": 2700000.0,
-      "source_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1042368",
+      "folder": "2024/02208",
+      "title": "Suministro de materiales para el servicio de electrofisiología y arritmias con cesión de equipamiento para la OSI BilbaoBasurto",
+      "organo": "OSAKIDETZA - Servicio Vasco de Salud -Director Gerente",
+      "importe": 2950705.5,
+      "source_url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/exposakisap2024002208/es_doc/index.html",
       "data_kind": "official_sample"
     },
     {
@@ -330,14 +314,6 @@
       "data_kind": "official_sample"
     },
     {
-      "folder": "CONTR 2025 0000385661",
-      "title": "obras de sellado de vertedero de inertes en t.m. de purullena (gr)",
-      "organo": "Consejería de Sostenibilidad y Medio Ambiente. Dirección General de Sostenibilidad Ambiental y Cambio Climático (En Transición)",
-      "importe": 1187457.55,
-      "source_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1036166",
-      "data_kind": "official_sample"
-    },
-    {
       "folder": "1000_ELECC/01/2027",
       "title": "Contrato de servicios para la realización de la captura de los datos de las mesas electorales, tratamiento y difusión de resultados y apoyo a las Juntas Electorales para los procesos electorales al Parlamento y Concejos Navarra 2027",
       "organo": "Dirección General de Presidencia, Gobierno Abierto y Relaciones con el Parlamento de Navarra",
@@ -346,11 +322,35 @@
       "data_kind": "official_sample"
     },
     {
-      "folder": "CONTR 2026 0000423700",
-      "title": "0000927/2026 acuerdo marco con una única empresa, para el suministro de tracto sucesivo y precio unitario al amparo del artículo 16.3.a) de la lcsp, de material genérico para higiene y protección perteneciente al subgrupo del catálogo de bienes y servicios del sas (su.pc.sani.01.02), con disponibilidad de uso y mantenimiento del equipamiento necesario para la utilización del material, para los centros integrantes de la central provincial de compras de almería.",
-      "organo": "Servicio Andaluz de Salud",
-      "importe": 945620.99,
-      "source_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1042472",
+      "folder": "CONTR 2025 0000442761",
+      "title": "pgrn-adecuacion cerramiento cinegetico monte traviesa (se-11003-ja) pgi",
+      "organo": "Agencia de Medio Ambiente y Agua de Andalucía",
+      "importe": 599957.13,
+      "source_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1040928",
+      "data_kind": "official_sample"
+    },
+    {
+      "folder": "8379_0005-CP01-2026-000173",
+      "title": "Plataforma de gestión de identidades y asistencia técnica para su implantación durante el periodo 2027-2029",
+      "organo": "el Director del Servicio de Telecomunicaciones, Infraestructuras y Ciberseguridad",
+      "importe": 541322.31,
+      "source_url": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=26121710275632D8739A",
+      "data_kind": "official_sample"
+    },
+    {
+      "folder": "Exp. 3773/2025",
+      "title": "L’objecte del contracte és l’execució de les obres contingudes en la rectificació de deficiències, actualització i revisió del projecte d’urbanització del PAU A-1 del PERI de Montví de Baix (Fase 2), al terme municipal de Moià, i que conté la intersecció amb la carretera C-59 amb el carrer Orriols i els canvis en el camí de connexió que es preveia entre el carrer Santa Elena i el carrer Tarragona de l’altra urbanització de Montví de Baix i connexions de serveis.",
+      "organo": "Ajuntament de Moià",
+      "importe": 480570.45,
+      "source_url": "https://contractaciopublica.cat/ca/detall-publicacio/26d378bc-f3a8-4ed4-9e1f-d32f4d1d00be/300976078",
+      "data_kind": "official_sample"
+    },
+    {
+      "folder": "57/26 PA",
+      "title": "Suministro de un peine de frecuencias óptico financiado por MCIU/ AEI /10.13039/501100011033 / UE, FEDER y por la Diputación Foral de Bizkaia para el proyecto Bizkaia Industrial Quantum – Hub.",
+      "organo": "UPV/EHU - Universidad del País Vasco-La Gerente de la UPV/EHU",
+      "importe": 477250.0,
+      "source_url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso764624/es_doc/index.html",
       "data_kind": "official_sample"
     }
   ],
