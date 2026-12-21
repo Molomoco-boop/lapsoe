@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T10:37:43.882260Z",
+  "generated_at": "2026-12-21T12:45:11.924209Z",
   "generated_by": "github-actions",
   "architecture": {
     "homepage": "cached_highlights_on_github",
@@ -7,22 +7,17 @@
     "hosting_note": "PC apagado OK: Pages + Worker + caché en GitHub."
   },
   "bdns_totals": {
-    "convocatorias_total": 672643,
-    "concesiones_total": 33036529,
+    "convocatorias_total": 672655,
+    "concesiones_total": 33052159,
     "provenance": "BDNS API totalElements",
     "data_kind": "official"
   },
-  "placsp_meta": {
-    "feed_updated": "2026-12-20T03:00:29.347+01:00",
-    "entries_sampled": 80,
-    "provenance": "PLACSP Atom sindicacion_1044",
-    "data_kind": "official_sample"
-  },
+  "placsp_meta": {},
   "shocks": [
     {
       "id": "bdns-universe",
       "eyebrow": "Universo BDNS · oficial",
-      "value_num": 33036529,
+      "value_num": 33052159,
       "value_kind": "number",
       "title": "concesiones de ayudas registradas",
       "note": "Metadato oficial totalElements",
@@ -32,332 +27,203 @@
     {
       "id": "top-grant-window",
       "eyebrow": "Ayuda más alta · últimos días",
-      "value_num": 10210170.25,
+      "value_num": 4742.46,
       "value_kind": "euro",
-      "title": "LABORATORIOS FARMACEUTICOS ROVI, S.A.",
-      "note": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES · 2026-12-18 · concedido ≠ pagado",
-      "href": "/subvenciones/161091696",
+      "title": "JUAN CUENCA DURAN",
+      "note": "VALENCIA · 2026-12-18 · concedido ≠ pagado",
+      "href": "/subvenciones/161118260",
       "data_kind": "official"
-    },
-    {
-      "id": "top-contract-feed",
-      "eyebrow": "Contrato top · feed PLACSP",
-      "value_num": 57310857.72,
-      "value_kind": "euro",
-      "title": "Servicio Andaluz de Salud",
-      "note": "0001140/2025 servicio de asistencia sanitaria complementaria de realización de pruebas diagnósticas a usuarios del servi",
-      "href": "/contratos",
-      "data_kind": "official_sample"
     }
   ],
   "top_grants": [
     {
-      "id": 161091696,
+      "id": 161118260,
       "fecha": "2026-12-18",
-      "importe": 10210170.25,
-      "beneficiario": "LABORATORIOS FARMACEUTICOS ROVI, S.A.",
-      "nif": "A28041283",
-      "convocatoria": "AYUDAS DEL CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN, E.P.E. PARA LA FINANCIACIÓN DE PROYECTOS DE  I+D (2026)",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
+      "importe": 4742.46,
+      "beneficiario": "JUAN CUENCA DURAN",
+      "nif": null,
+      "convocatoria": "CONVOCATORIA SUBVENCIONES PRIMEROS PASOS 2026",
+      "territorio": "VALENCIA",
+      "organo": "AYUNTAMIENTO DE VALENCIA",
       "data_kind": "official",
-      "window": "2026-12-17 → 2026-12-20"
+      "window": "2026-12-18 → 2026-12-21"
     },
     {
-      "id": 161091694,
+      "id": 161118252,
       "fecha": "2026-12-18",
-      "importe": 3492145.1,
-      "beneficiario": "CONSTRUCCIONES Y AUXILIAR DE FERROCARRILES, S.A.",
-      "nif": "A20001020",
-      "convocatoria": "AYUDAS DEL CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN, E.P.E. PARA LA FINANCIACIÓN DE PROYECTOS DE  I+D (2026)",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
+      "importe": 3542.46,
+      "beneficiario": "PABLO SALA MARTINEZ",
+      "nif": null,
+      "convocatoria": "CONVOCATORIA SUBVENCIONES PRIMEROS PASOS 2026",
+      "territorio": "VALENCIA",
+      "organo": "AYUNTAMIENTO DE VALENCIA",
       "data_kind": "official",
-      "window": "2026-12-17 → 2026-12-20"
+      "window": "2026-12-18 → 2026-12-21"
     },
     {
-      "id": 161091699,
+      "id": 161118312,
       "fecha": "2026-12-18",
-      "importe": 1534519.45,
-      "beneficiario": "APC EUROPE SL",
-      "nif": "B61332318",
-      "convocatoria": "AYUDAS DEL CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN, E.P.E. PARA LA FINANCIACIÓN DE PROYECTOS DE  I+D (2026)",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
+      "importe": 2942.46,
+      "beneficiario": "FEDERICO VERZINI VALLEE",
+      "nif": null,
+      "convocatoria": "CONVOCATORIA SUBVENCIONES PRIMEROS PASOS 2026",
+      "territorio": "VALENCIA",
+      "organo": "AYUNTAMIENTO DE VALENCIA",
       "data_kind": "official",
-      "window": "2026-12-17 → 2026-12-20"
+      "window": "2026-12-18 → 2026-12-21"
     },
     {
-      "id": 161091686,
+      "id": 161118291,
       "fecha": "2026-12-18",
-      "importe": 1338032.09,
-      "beneficiario": "NUNHEMS SPAIN SOCIEDAD ANONIMA",
-      "nif": "A46004156",
-      "convocatoria": "AYUDAS DEL CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN, E.P.E. PARA LA FINANCIACIÓN DE PROYECTOS DE  I+D (2026)",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
+      "importe": 2942.46,
+      "beneficiario": "IGNACIO SEGARRA SALAS",
+      "nif": null,
+      "convocatoria": "CONVOCATORIA SUBVENCIONES PRIMEROS PASOS 2026",
+      "territorio": "VALENCIA",
+      "organo": "AYUNTAMIENTO DE VALENCIA",
       "data_kind": "official",
-      "window": "2026-12-17 → 2026-12-20"
+      "window": "2026-12-18 → 2026-12-21"
     },
     {
-      "id": 161091709,
+      "id": 161118280,
       "fecha": "2026-12-18",
-      "importe": 1080684.2,
-      "beneficiario": "CONTADORES DE AGUA DE ZARAGOZA, S.A.",
-      "nif": "A50096247",
-      "convocatoria": "AYUDAS DEL CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN, E.P.E. PARA LA FINANCIACIÓN DE PROYECTOS DE  I+D (2026)",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
+      "importe": 2942.46,
+      "beneficiario": "CARMEN NATANLIA HUGUET CLEMENTE",
+      "nif": null,
+      "convocatoria": "CONVOCATORIA SUBVENCIONES PRIMEROS PASOS 2026",
+      "territorio": "VALENCIA",
+      "organo": "AYUNTAMIENTO DE VALENCIA",
       "data_kind": "official",
-      "window": "2026-12-17 → 2026-12-20"
+      "window": "2026-12-18 → 2026-12-21"
     },
     {
-      "id": 161091683,
+      "id": 161118268,
       "fecha": "2026-12-18",
-      "importe": 1064705.75,
-      "beneficiario": "LABORATORIOS LICONSA SA",
-      "nif": "A08576134",
-      "convocatoria": "AYUDAS DEL CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN, E.P.E. PARA LA FINANCIACIÓN DE PROYECTOS DE  I+D (2026)",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
+      "importe": 2942.46,
+      "beneficiario": "IVAN PALOMERA RODRIGUEZ",
+      "nif": null,
+      "convocatoria": "CONVOCATORIA SUBVENCIONES PRIMEROS PASOS 2026",
+      "territorio": "VALENCIA",
+      "organo": "AYUNTAMIENTO DE VALENCIA",
       "data_kind": "official",
-      "window": "2026-12-17 → 2026-12-20"
+      "window": "2026-12-18 → 2026-12-21"
     },
     {
-      "id": 161091684,
+      "id": 161118259,
       "fecha": "2026-12-18",
-      "importe": 916270.87,
-      "beneficiario": "REFRACTORY SOLUTIONS INSERTEC SL",
-      "nif": "B95771234",
-      "convocatoria": "AYUDAS DEL CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN, E.P.E. PARA LA FINANCIACIÓN DE PROYECTOS DE  I+D (2026)",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
+      "importe": 2942.46,
+      "beneficiario": "DAVID RUIZ BALLESTA",
+      "nif": null,
+      "convocatoria": "CONVOCATORIA SUBVENCIONES PRIMEROS PASOS 2026",
+      "territorio": "VALENCIA",
+      "organo": "AYUNTAMIENTO DE VALENCIA",
       "data_kind": "official",
-      "window": "2026-12-17 → 2026-12-20"
+      "window": "2026-12-18 → 2026-12-21"
     },
     {
-      "id": 161091711,
+      "id": 161118246,
       "fecha": "2026-12-18",
-      "importe": 815642.15,
-      "beneficiario": "SANJO FINEBLANKING BARCELONA SA",
-      "nif": "A08683864",
-      "convocatoria": "AYUDAS DEL CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN, E.P.E. PARA LA FINANCIACIÓN DE PROYECTOS DE  I+D (2026)",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
+      "importe": 2942.46,
+      "beneficiario": "BERNARDO MIR CARBONELL",
+      "nif": null,
+      "convocatoria": "CONVOCATORIA SUBVENCIONES PRIMEROS PASOS 2026",
+      "territorio": "VALENCIA",
+      "organo": "AYUNTAMIENTO DE VALENCIA",
       "data_kind": "official",
-      "window": "2026-12-17 → 2026-12-20"
+      "window": "2026-12-18 → 2026-12-21"
     },
     {
-      "id": 161091706,
+      "id": 161118241,
       "fecha": "2026-12-18",
-      "importe": 686639.35,
-      "beneficiario": "CONSULTING INFORMATICO DE CANTABRIA, S.L.",
-      "nif": "B39361019",
-      "convocatoria": "AYUDAS DEL CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN, E.P.E. PARA LA FINANCIACIÓN DE PROYECTOS DE  I+D (2026)",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
+      "importe": 2942.46,
+      "beneficiario": "PAULA SEBASTIAN BARRACHINA",
+      "nif": null,
+      "convocatoria": "CONVOCATORIA SUBVENCIONES PRIMEROS PASOS 2026",
+      "territorio": "VALENCIA",
+      "organo": "AYUNTAMIENTO DE VALENCIA",
       "data_kind": "official",
-      "window": "2026-12-17 → 2026-12-20"
+      "window": "2026-12-18 → 2026-12-21"
     },
     {
-      "id": 161091679,
+      "id": 161118237,
       "fecha": "2026-12-18",
-      "importe": 677232.4,
-      "beneficiario": "AZIMUTEL SA",
-      "nif": "A96742671",
-      "convocatoria": "AYUDAS DEL CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN, E.P.E. PARA LA FINANCIACIÓN DE PROYECTOS DE  I+D (2026)",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
+      "importe": 2942.46,
+      "beneficiario": "FRANCISCO JOSE ARNALDOS JIMENEZ",
+      "nif": null,
+      "convocatoria": "CONVOCATORIA SUBVENCIONES PRIMEROS PASOS 2026",
+      "territorio": "VALENCIA",
+      "organo": "AYUNTAMIENTO DE VALENCIA",
       "data_kind": "official",
-      "window": "2026-12-17 → 2026-12-20"
+      "window": "2026-12-18 → 2026-12-21"
     },
     {
-      "id": 161091731,
+      "id": 161118233,
       "fecha": "2026-12-18",
-      "importe": 617331.2,
-      "beneficiario": "AGRAZ, S.A.",
-      "nif": "A06005250",
-      "convocatoria": "AYUDAS DEL CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN, E.P.E. PARA LA FINANCIACIÓN DE PROYECTOS DE  I+D (2026)",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
+      "importe": 2942.46,
+      "beneficiario": "JOSE MANUEL OLMOS ORDUÑA",
+      "nif": null,
+      "convocatoria": "CONVOCATORIA SUBVENCIONES PRIMEROS PASOS 2026",
+      "territorio": "VALENCIA",
+      "organo": "AYUNTAMIENTO DE VALENCIA",
       "data_kind": "official",
-      "window": "2026-12-17 → 2026-12-20"
+      "window": "2026-12-18 → 2026-12-21"
     },
     {
-      "id": 161091682,
+      "id": 161118232,
       "fecha": "2026-12-18",
-      "importe": 594731.7,
-      "beneficiario": "ALCYON PHOTONICS SL",
-      "nif": "B88034392",
-      "convocatoria": "AYUDAS DEL CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN, E.P.E. PARA LA FINANCIACIÓN DE PROYECTOS DE  I+D (2026)",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
+      "importe": 2942.46,
+      "beneficiario": "ANA COLLADO GINER",
+      "nif": null,
+      "convocatoria": "CONVOCATORIA SUBVENCIONES PRIMEROS PASOS 2026",
+      "territorio": "VALENCIA",
+      "organo": "AYUNTAMIENTO DE VALENCIA",
       "data_kind": "official",
-      "window": "2026-12-17 → 2026-12-20"
+      "window": "2026-12-18 → 2026-12-21"
     },
     {
-      "id": 161091716,
+      "id": 161118265,
       "fecha": "2026-12-18",
-      "importe": 585885.61,
-      "beneficiario": "INFARMADE SOCIEDAD LIMITADA",
-      "nif": "B91565424",
-      "convocatoria": "AYUDAS DEL CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN, E.P.E. PARA LA FINANCIACIÓN DE PROYECTOS DE  I+D (2026)",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
+      "importe": 2342.46,
+      "beneficiario": "ELVIRA TEBAR HERREROS",
+      "nif": null,
+      "convocatoria": "CONVOCATORIA SUBVENCIONES PRIMEROS PASOS 2026",
+      "territorio": "VALENCIA",
+      "organo": "AYUNTAMIENTO DE VALENCIA",
       "data_kind": "official",
-      "window": "2026-12-17 → 2026-12-20"
+      "window": "2026-12-18 → 2026-12-21"
     },
     {
-      "id": 161091680,
+      "id": 161118242,
       "fecha": "2026-12-18",
-      "importe": 491631.5,
-      "beneficiario": "FRIDAY SYSTEMS SL",
-      "nif": "B13762562",
-      "convocatoria": "AYUDAS DEL CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN, E.P.E. PARA LA FINANCIACIÓN DE PROYECTOS DE  I+D (2026)",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
+      "importe": 2342.46,
+      "beneficiario": "IRENE SOLE ANDREU",
+      "nif": null,
+      "convocatoria": "CONVOCATORIA SUBVENCIONES PRIMEROS PASOS 2026",
+      "territorio": "VALENCIA",
+      "organo": "AYUNTAMIENTO DE VALENCIA",
       "data_kind": "official",
-      "window": "2026-12-17 → 2026-12-20"
+      "window": "2026-12-18 → 2026-12-21"
     },
     {
-      "id": 161091689,
+      "id": 161118321,
       "fecha": "2026-12-18",
-      "importe": 463845,
-      "beneficiario": "MARTINEZ NIETO, S.A.",
-      "nif": "A30603757",
-      "convocatoria": "AYUDAS DEL CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN, E.P.E. PARA LA FINANCIACIÓN DE PROYECTOS DE  I+D (2026)",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
+      "importe": 2042.46,
+      "beneficiario": "MARIA PINA SARRION",
+      "nif": null,
+      "convocatoria": "CONVOCATORIA SUBVENCIONES PRIMEROS PASOS 2026",
+      "territorio": "VALENCIA",
+      "organo": "AYUNTAMIENTO DE VALENCIA",
       "data_kind": "official",
-      "window": "2026-12-17 → 2026-12-20"
+      "window": "2026-12-18 → 2026-12-21"
     }
   ],
-  "top_contracts": [
-    {
-      "folder": "CONTR 2025 0000737232",
-      "title": "0001140/2025 servicio de asistencia sanitaria complementaria de realización de pruebas diagnósticas a usuarios del servicio andaluz de salud (sas) de la provincia de málaga en centros sanitarios y servicios privados de la provincia de málaga,mediante procedimiento abierto y presentación electrónica de ofertas",
-      "organo": "Servicio Andaluz de Salud",
-      "importe": 57310857.72,
-      "source_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=895573",
-      "data_kind": "official_sample"
-    },
-    {
-      "folder": "A/SUM-031915/2026",
-      "title": "Acuerdo marco de suministro de mobiliario escolar para centros docentes no universitarios de la Comunidad de Madrid",
-      "organo": "Consejería de Educación, Ciencia y Universidades",
-      "importe": 15438916.34,
-      "source_url": "https://contratos-publicos.comunidad.madrid/contrato-publico/acuerdo-marco-suministro-mobiliario-escolar-centros-docentes-no-universitarios",
-      "data_kind": "official_sample"
-    },
-    {
-      "folder": "8085_MA26_0003",
-      "title": "Suministro de energía eléctrica y gas natural para las sociedades públicas del Gobierno de Navarra, periodo 2028-2031",
-      "organo": "Persona que ostente las facultades de representación respecto de CPEN",
-      "importe": 12133395.0,
-      "source_url": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=26121809221868A486B5",
-      "data_kind": "official_sample"
-    },
-    {
-      "folder": "AJT/143780/2026",
-      "title": "Contrato de servicios de gestión de las escuelas infantiles municipales (2 lotes)",
-      "organo": "Ajuntament de l'Hospitalet de Llobregat",
-      "importe": 9956463.18,
-      "source_url": "https://contractaciopublica.cat/es/detall-publicacio/2e3e81a0-9baa-4e6a-8e2a-38d68ba2533c/300976350",
-      "data_kind": "official_sample"
-    },
-    {
-      "folder": "CONTR 2026 0000086582",
-      "title": "terminación de las obras fase i de la remodel. integral del p.d. la garza",
-      "organo": "Consejería de Cultura y Deporte. Secretaría General Técnica (En Transición)",
-      "importe": 3358075.76,
-      "source_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=981383",
-      "data_kind": "official_sample"
-    },
-    {
-      "folder": "3051_cont_servicios / 2026 / 9",
-      "title": "Gestión de los servicios de portería, socorrismo, mantenimiento, limpieza y otros ARANZADI",
-      "organo": "Junta de Gobierno Local",
-      "importe": 3325679.68,
-      "source_url": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=261126163025E136DA5F",
-      "data_kind": "official_sample"
-    },
-    {
-      "folder": "SOC-2027-5",
-      "title": "Servicios de limpieza en edificios y dependencias administrativas del Servei Públic d'Ocupació de Catalunya (SOC) para el año 2027.",
-      "organo": "Servei Públic d'Ocupació de Catalunya",
-      "importe": 3187534.05,
-      "source_url": "https://contractaciopublica.cat/ca/detall-publicacio/54d2d317-d071-402b-bcaf-4d980d967cb0/300976410",
-      "data_kind": "official_sample"
-    },
-    {
-      "folder": "2024/02208",
-      "title": "Suministro de materiales para el servicio de electrofisiología y arritmias con cesión de equipamiento para la OSI BilbaoBasurto",
-      "organo": "OSAKIDETZA - Servicio Vasco de Salud -Director Gerente",
-      "importe": 2950705.5,
-      "source_url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/exposakisap2024002208/es_doc/index.html",
-      "data_kind": "official_sample"
-    },
-    {
-      "folder": "CONTR 2026 0000196054",
-      "title": "Construcción de Centro de Empleo en Motril",
-      "organo": "Dirección Provincial del Servicio Andaluz de Empleo de Granada",
-      "importe": 2119960.83,
-      "source_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1013999",
-      "data_kind": "official_sample"
-    },
-    {
-      "folder": "2026-06-PN-SB",
-      "title": "Actualització tecnològica de l'equip de ressonància magnètica (RM) de 1,5T Philips dStream (núm. de sèrie 5479) de la unitat de ressonància magnètica (RM) de l'IDI Girona – Hospital Universitari Doctor Josep Trueta, amb execució en règim de clau en mà de les obres d'adequació necessàries, i la garantia i el servei tècnic associats",
-      "organo": "Institut de Diagnòstic per la Imatge (IDI)",
-      "importe": 1322314.05,
-      "source_url": "https://contractaciopublica.cat/ca/detall-publicacio/72e0f882-89bb-45b5-84f8-cbcdd1d83821/300976414",
-      "data_kind": "official_sample"
-    },
-    {
-      "folder": "1000_ELECC/01/2027",
-      "title": "Contrato de servicios para la realización de la captura de los datos de las mesas electorales, tratamiento y difusión de resultados y apoyo a las Juntas Electorales para los procesos electorales al Parlamento y Concejos Navarra 2027",
-      "organo": "Dirección General de Presidencia, Gobierno Abierto y Relaciones con el Parlamento de Navarra",
-      "importe": 965700.0,
-      "source_url": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=2612181131116E2B30DC",
-      "data_kind": "official_sample"
-    },
-    {
-      "folder": "CONTR 2025 0000442761",
-      "title": "pgrn-adecuacion cerramiento cinegetico monte traviesa (se-11003-ja) pgi",
-      "organo": "Agencia de Medio Ambiente y Agua de Andalucía",
-      "importe": 599957.13,
-      "source_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1040928",
-      "data_kind": "official_sample"
-    },
-    {
-      "folder": "8379_0005-CP01-2026-000173",
-      "title": "Plataforma de gestión de identidades y asistencia técnica para su implantación durante el periodo 2027-2029",
-      "organo": "el Director del Servicio de Telecomunicaciones, Infraestructuras y Ciberseguridad",
-      "importe": 541322.31,
-      "source_url": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=26121710275632D8739A",
-      "data_kind": "official_sample"
-    },
-    {
-      "folder": "Exp. 3773/2025",
-      "title": "L’objecte del contracte és l’execució de les obres contingudes en la rectificació de deficiències, actualització i revisió del projecte d’urbanització del PAU A-1 del PERI de Montví de Baix (Fase 2), al terme municipal de Moià, i que conté la intersecció amb la carretera C-59 amb el carrer Orriols i els canvis en el camí de connexió que es preveia entre el carrer Santa Elena i el carrer Tarragona de l’altra urbanització de Montví de Baix i connexions de serveis.",
-      "organo": "Ajuntament de Moià",
-      "importe": 480570.45,
-      "source_url": "https://contractaciopublica.cat/ca/detall-publicacio/26d378bc-f3a8-4ed4-9e1f-d32f4d1d00be/300976078",
-      "data_kind": "official_sample"
-    },
-    {
-      "folder": "57/26 PA",
-      "title": "Suministro de un peine de frecuencias óptico financiado por MCIU/ AEI /10.13039/501100011033 / UE, FEDER y por la Diputación Foral de Bizkaia para el proyecto Bizkaia Industrial Quantum – Hub.",
-      "organo": "UPV/EHU - Universidad del País Vasco-La Gerente de la UPV/EHU",
-      "importe": 477250.0,
-      "source_url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso764624/es_doc/index.html",
-      "data_kind": "official_sample"
-    }
-  ],
+  "top_contracts": [],
   "top_encargos": [],
   "local": null,
   "local_analysis_summary": null,
-  "errors": [],
+  "errors": [
+    "placsp: <urlopen error timed out>"
+  ],
   "disclaimer": "Portada cacheada en GitHub. Navegación/búsqueda en vivo vía Cloudflare Worker. Concesión ≠ pago.",
   "site": "Lapsoe Machinery"
 }
