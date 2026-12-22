@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T12:45:11.924209Z",
+  "generated_at": "2026-12-22T12:28:40.670484Z",
   "generated_by": "github-actions",
   "architecture": {
     "homepage": "cached_highlights_on_github",
@@ -7,17 +7,22 @@
     "hosting_note": "PC apagado OK: Pages + Worker + caché en GitHub."
   },
   "bdns_totals": {
-    "convocatorias_total": 672655,
-    "concesiones_total": 33052159,
+    "convocatorias_total": 673092,
+    "concesiones_total": 33085166,
     "provenance": "BDNS API totalElements",
     "data_kind": "official"
   },
-  "placsp_meta": {},
+  "placsp_meta": {
+    "feed_updated": "2026-12-22T03:00:42.655+01:00",
+    "entries_sampled": 80,
+    "provenance": "PLACSP Atom sindicacion_1044",
+    "data_kind": "official_sample"
+  },
   "shocks": [
     {
       "id": "bdns-universe",
       "eyebrow": "Universo BDNS · oficial",
-      "value_num": 33052159,
+      "value_num": 33085166,
       "value_kind": "number",
       "title": "concesiones de ayudas registradas",
       "note": "Metadato oficial totalElements",
@@ -27,203 +32,332 @@
     {
       "id": "top-grant-window",
       "eyebrow": "Ayuda más alta · últimos días",
-      "value_num": 4742.46,
+      "value_num": 4500000,
       "value_kind": "euro",
-      "title": "JUAN CUENCA DURAN",
-      "note": "VALENCIA · 2026-12-18 · concedido ≠ pagado",
-      "href": "/subvenciones/161118260",
+      "title": "FUNDACION CENTRO ESTUDIOS DE FISICA",
+      "note": "ARAGÓN · 2026-12-21 · concedido ≠ pagado",
+      "href": "/subvenciones/161161016",
       "data_kind": "official"
+    },
+    {
+      "id": "top-contract-feed",
+      "eyebrow": "Contrato top · feed PLACSP",
+      "value_num": 91284660.0,
+      "value_kind": "euro",
+      "title": "Consejería de Familia, Juventud y Asuntos Sociales",
+      "note": "Atención a personas adultas con discapacidad intelectual afectadas de trastornos del espectro del autismo (2 lotes)",
+      "href": "/contratos",
+      "data_kind": "official_sample"
     }
   ],
   "top_grants": [
     {
-      "id": 161118260,
-      "fecha": "2026-12-18",
-      "importe": 4742.46,
-      "beneficiario": "JUAN CUENCA DURAN",
-      "nif": null,
-      "convocatoria": "CONVOCATORIA SUBVENCIONES PRIMEROS PASOS 2026",
-      "territorio": "VALENCIA",
-      "organo": "AYUNTAMIENTO DE VALENCIA",
+      "id": 161161016,
+      "fecha": "2026-12-21",
+      "importe": 4500000,
+      "beneficiario": "FUNDACION CENTRO ESTUDIOS DE FISICA",
+      "nif": "G44227148",
+      "convocatoria": "Convocatoria instrumental 2026. Dirección General de Ciencia e Investigación. Departamento de Empleo, Ciencia y Universidades. Subvenciones directas. Texto refundido de la Ley de Subvenciones de Aragón aprobado por Decreto Legislativo 2/2023, de 3 de mayo",
+      "territorio": "ARAGÓN",
+      "organo": "DIRECCIÓN GENERAL DE CIENCIA E INVESTIGACIÓN",
       "data_kind": "official",
-      "window": "2026-12-18 → 2026-12-21"
+      "window": "2026-12-19 → 2026-12-22"
     },
     {
-      "id": 161118252,
-      "fecha": "2026-12-18",
-      "importe": 3542.46,
-      "beneficiario": "PABLO SALA MARTINEZ",
-      "nif": null,
-      "convocatoria": "CONVOCATORIA SUBVENCIONES PRIMEROS PASOS 2026",
-      "territorio": "VALENCIA",
-      "organo": "AYUNTAMIENTO DE VALENCIA",
+      "id": 161153723,
+      "fecha": "2026-12-21",
+      "importe": 2296716.27,
+      "beneficiario": "TETRANEURON SL",
+      "nif": "B86596954",
+      "convocatoria": "AYUDAS CONCESIÓN DIRECTA SELLO EXCELENCIA 2026",
+      "territorio": "COMUNIDAD DE MADRID",
+      "organo": "CONSEJERÍA DE EDUCACIÓN, CIENCIA Y UNIVERSIDADES",
       "data_kind": "official",
-      "window": "2026-12-18 → 2026-12-21"
+      "window": "2026-12-19 → 2026-12-22"
     },
     {
-      "id": 161118312,
-      "fecha": "2026-12-18",
-      "importe": 2942.46,
-      "beneficiario": "FEDERICO VERZINI VALLEE",
+      "id": 161153650,
+      "fecha": "2026-12-21",
+      "importe": 1735213.4,
+      "beneficiario": "Q2818013A UNIVERSIDAD AUTONOMA DE MADRID",
       "nif": null,
-      "convocatoria": "CONVOCATORIA SUBVENCIONES PRIMEROS PASOS 2026",
-      "territorio": "VALENCIA",
-      "organo": "AYUNTAMIENTO DE VALENCIA",
+      "convocatoria": "CONV AYUDAS PARA EQUIPAM CIENTÍF-TÉCN DE REDLAB 2026 E INFRAESTR CM FEDER",
+      "territorio": "COMUNIDAD DE MADRID",
+      "organo": "CONSEJERÍA DE EDUCACIÓN, CIENCIA Y UNIVERSIDADES",
       "data_kind": "official",
-      "window": "2026-12-18 → 2026-12-21"
+      "window": "2026-12-19 → 2026-12-22"
     },
     {
-      "id": 161118291,
-      "fecha": "2026-12-18",
-      "importe": 2942.46,
-      "beneficiario": "IGNACIO SEGARRA SALAS",
+      "id": 161153651,
+      "fecha": "2026-12-21",
+      "importe": 970524.44,
+      "beneficiario": "Q2818014I UNIVERSIDAD COMPLUTENSE DE MADRID",
       "nif": null,
-      "convocatoria": "CONVOCATORIA SUBVENCIONES PRIMEROS PASOS 2026",
-      "territorio": "VALENCIA",
-      "organo": "AYUNTAMIENTO DE VALENCIA",
+      "convocatoria": "CONV AYUDAS PARA EQUIPAM CIENTÍF-TÉCN DE REDLAB 2026 E INFRAESTR CM FEDER",
+      "territorio": "COMUNIDAD DE MADRID",
+      "organo": "CONSEJERÍA DE EDUCACIÓN, CIENCIA Y UNIVERSIDADES",
       "data_kind": "official",
-      "window": "2026-12-18 → 2026-12-21"
+      "window": "2026-12-19 → 2026-12-22"
     },
     {
-      "id": 161118280,
-      "fecha": "2026-12-18",
-      "importe": 2942.46,
-      "beneficiario": "CARMEN NATANLIA HUGUET CLEMENTE",
+      "id": 161153700,
+      "fecha": "2026-12-21",
+      "importe": 907200,
+      "beneficiario": "Q2803011B UNIVERSIDAD REY JUAN CARLOS",
       "nif": null,
-      "convocatoria": "CONVOCATORIA SUBVENCIONES PRIMEROS PASOS 2026",
-      "territorio": "VALENCIA",
-      "organo": "AYUNTAMIENTO DE VALENCIA",
+      "convocatoria": "LINEA 1a AYUD, CONV AYUDANTES Y TÉCN. 2026-2027. FSE PLUS",
+      "territorio": "COMUNIDAD DE MADRID",
+      "organo": "CONSEJERÍA DE EDUCACIÓN, CIENCIA Y UNIVERSIDADES",
       "data_kind": "official",
-      "window": "2026-12-18 → 2026-12-21"
+      "window": "2026-12-19 → 2026-12-22"
     },
     {
-      "id": 161118268,
-      "fecha": "2026-12-18",
-      "importe": 2942.46,
-      "beneficiario": "IVAN PALOMERA RODRIGUEZ",
+      "id": 161153699,
+      "fecha": "2026-12-21",
+      "importe": 907200,
+      "beneficiario": "Q2818015F UNIVERSIDAD POLITECNICA DE MADRID",
       "nif": null,
-      "convocatoria": "CONVOCATORIA SUBVENCIONES PRIMEROS PASOS 2026",
-      "territorio": "VALENCIA",
-      "organo": "AYUNTAMIENTO DE VALENCIA",
+      "convocatoria": "LINEA 1a AYUD, CONV AYUDANTES Y TÉCN. 2026-2027. FSE PLUS",
+      "territorio": "COMUNIDAD DE MADRID",
+      "organo": "CONSEJERÍA DE EDUCACIÓN, CIENCIA Y UNIVERSIDADES",
       "data_kind": "official",
-      "window": "2026-12-18 → 2026-12-21"
+      "window": "2026-12-19 → 2026-12-22"
     },
     {
-      "id": 161118259,
-      "fecha": "2026-12-18",
-      "importe": 2942.46,
-      "beneficiario": "DAVID RUIZ BALLESTA",
+      "id": 161153694,
+      "fecha": "2026-12-21",
+      "importe": 756000,
+      "beneficiario": "Q2818013A UNIVERSIDAD AUTONOMA DE MADRID",
       "nif": null,
-      "convocatoria": "CONVOCATORIA SUBVENCIONES PRIMEROS PASOS 2026",
-      "territorio": "VALENCIA",
-      "organo": "AYUNTAMIENTO DE VALENCIA",
+      "convocatoria": "LINEA 1a AYUD, CONV AYUDANTES Y TÉCN. 2026-2027. FSE PLUS",
+      "territorio": "COMUNIDAD DE MADRID",
+      "organo": "CONSEJERÍA DE EDUCACIÓN, CIENCIA Y UNIVERSIDADES",
       "data_kind": "official",
-      "window": "2026-12-18 → 2026-12-21"
+      "window": "2026-12-19 → 2026-12-22"
     },
     {
-      "id": 161118246,
-      "fecha": "2026-12-18",
-      "importe": 2942.46,
-      "beneficiario": "BERNARDO MIR CARBONELL",
+      "id": 161153696,
+      "fecha": "2026-12-21",
+      "importe": 680400,
+      "beneficiario": "Q2818014I UNIVERSIDAD COMPLUTENSE DE MADRID",
       "nif": null,
-      "convocatoria": "CONVOCATORIA SUBVENCIONES PRIMEROS PASOS 2026",
-      "territorio": "VALENCIA",
-      "organo": "AYUNTAMIENTO DE VALENCIA",
+      "convocatoria": "LINEA 1a AYUD, CONV AYUDANTES Y TÉCN. 2026-2027. FSE PLUS",
+      "territorio": "COMUNIDAD DE MADRID",
+      "organo": "CONSEJERÍA DE EDUCACIÓN, CIENCIA Y UNIVERSIDADES",
       "data_kind": "official",
-      "window": "2026-12-18 → 2026-12-21"
+      "window": "2026-12-19 → 2026-12-22"
     },
     {
-      "id": 161118241,
-      "fecha": "2026-12-18",
-      "importe": 2942.46,
-      "beneficiario": "PAULA SEBASTIAN BARRACHINA",
+      "id": 161153660,
+      "fecha": "2026-12-21",
+      "importe": 604800,
+      "beneficiario": "Q2818002D AG.ESTATAL CONSEJO SUP.INVESTG.CIEN",
       "nif": null,
-      "convocatoria": "CONVOCATORIA SUBVENCIONES PRIMEROS PASOS 2026",
-      "territorio": "VALENCIA",
-      "organo": "AYUNTAMIENTO DE VALENCIA",
+      "convocatoria": "LINEA 1a AYUD, CONV AYUDANTES Y TÉCN. 2026-2027. FSE PLUS",
+      "territorio": "COMUNIDAD DE MADRID",
+      "organo": "CONSEJERÍA DE EDUCACIÓN, CIENCIA Y UNIVERSIDADES",
       "data_kind": "official",
-      "window": "2026-12-18 → 2026-12-21"
+      "window": "2026-12-19 → 2026-12-22"
     },
     {
-      "id": 161118237,
-      "fecha": "2026-12-18",
-      "importe": 2942.46,
-      "beneficiario": "FRANCISCO JOSE ARNALDOS JIMENEZ",
+      "id": 161153697,
+      "fecha": "2026-12-21",
+      "importe": 529200,
+      "beneficiario": "Q2818018J UNIVERSIDAD DE ALCALÁ",
       "nif": null,
-      "convocatoria": "CONVOCATORIA SUBVENCIONES PRIMEROS PASOS 2026",
-      "territorio": "VALENCIA",
-      "organo": "AYUNTAMIENTO DE VALENCIA",
+      "convocatoria": "LINEA 1a AYUD, CONV AYUDANTES Y TÉCN. 2026-2027. FSE PLUS",
+      "territorio": "COMUNIDAD DE MADRID",
+      "organo": "CONSEJERÍA DE EDUCACIÓN, CIENCIA Y UNIVERSIDADES",
       "data_kind": "official",
-      "window": "2026-12-18 → 2026-12-21"
+      "window": "2026-12-19 → 2026-12-22"
     },
     {
-      "id": 161118233,
-      "fecha": "2026-12-18",
-      "importe": 2942.46,
-      "beneficiario": "JOSE MANUEL OLMOS ORDUÑA",
+      "id": 161153644,
+      "fecha": "2026-12-21",
+      "importe": 484506.28,
+      "beneficiario": "Q2818002D AG.ESTATAL CONSEJO SUP.INVESTG.CIEN",
       "nif": null,
-      "convocatoria": "CONVOCATORIA SUBVENCIONES PRIMEROS PASOS 2026",
-      "territorio": "VALENCIA",
-      "organo": "AYUNTAMIENTO DE VALENCIA",
+      "convocatoria": "CONV AYUDAS PARA EQUIPAM CIENTÍF-TÉCN DE REDLAB 2026 E INFRAESTR CM FEDER",
+      "territorio": "COMUNIDAD DE MADRID",
+      "organo": "CONSEJERÍA DE EDUCACIÓN, CIENCIA Y UNIVERSIDADES",
       "data_kind": "official",
-      "window": "2026-12-18 → 2026-12-21"
+      "window": "2026-12-19 → 2026-12-22"
     },
     {
-      "id": 161118232,
-      "fecha": "2026-12-18",
-      "importe": 2942.46,
-      "beneficiario": "ANA COLLADO GINER",
+      "id": 161153722,
+      "fecha": "2026-12-21",
+      "importe": 472500,
+      "beneficiario": "Q2803011B UNIVERSIDAD REY JUAN CARLOS",
       "nif": null,
-      "convocatoria": "CONVOCATORIA SUBVENCIONES PRIMEROS PASOS 2026",
-      "territorio": "VALENCIA",
-      "organo": "AYUNTAMIENTO DE VALENCIA",
+      "convocatoria": "LINEA 2a TÉCNICOS, CONV AYUDANTES INVEST Y TÉCN LABOR. 2026-2027. FSE PLUS",
+      "territorio": "COMUNIDAD DE MADRID",
+      "organo": "CONSEJERÍA DE EDUCACIÓN, CIENCIA Y UNIVERSIDADES",
       "data_kind": "official",
-      "window": "2026-12-18 → 2026-12-21"
+      "window": "2026-12-19 → 2026-12-22"
     },
     {
-      "id": 161118265,
-      "fecha": "2026-12-18",
-      "importe": 2342.46,
-      "beneficiario": "ELVIRA TEBAR HERREROS",
+      "id": 161153715,
+      "fecha": "2026-12-21",
+      "importe": 472500,
+      "beneficiario": "Q2818013A UNIVERSIDAD AUTONOMA DE MADRID",
       "nif": null,
-      "convocatoria": "CONVOCATORIA SUBVENCIONES PRIMEROS PASOS 2026",
-      "territorio": "VALENCIA",
-      "organo": "AYUNTAMIENTO DE VALENCIA",
+      "convocatoria": "LINEA 2a TÉCNICOS, CONV AYUDANTES INVEST Y TÉCN LABOR. 2026-2027. FSE PLUS",
+      "territorio": "COMUNIDAD DE MADRID",
+      "organo": "CONSEJERÍA DE EDUCACIÓN, CIENCIA Y UNIVERSIDADES",
       "data_kind": "official",
-      "window": "2026-12-18 → 2026-12-21"
+      "window": "2026-12-19 → 2026-12-22"
     },
     {
-      "id": 161118242,
-      "fecha": "2026-12-18",
-      "importe": 2342.46,
-      "beneficiario": "IRENE SOLE ANDREU",
+      "id": 161153702,
+      "fecha": "2026-12-21",
+      "importe": 472500,
+      "beneficiario": "Q2820002J CENTRO INVEST.ENERGETICAS, MEDIOAMBIENTA",
       "nif": null,
-      "convocatoria": "CONVOCATORIA SUBVENCIONES PRIMEROS PASOS 2026",
-      "territorio": "VALENCIA",
-      "organo": "AYUNTAMIENTO DE VALENCIA",
+      "convocatoria": "LINEA 2a TÉCNICOS, CONV AYUDANTES INVEST Y TÉCN LABOR. 2026-2027. FSE PLUS",
+      "territorio": "COMUNIDAD DE MADRID",
+      "organo": "CONSEJERÍA DE EDUCACIÓN, CIENCIA Y UNIVERSIDADES",
       "data_kind": "official",
-      "window": "2026-12-18 → 2026-12-21"
+      "window": "2026-12-19 → 2026-12-22"
     },
     {
-      "id": 161118321,
-      "fecha": "2026-12-18",
-      "importe": 2042.46,
-      "beneficiario": "MARIA PINA SARRION",
+      "id": 161153657,
+      "fecha": "2026-12-21",
+      "importe": 398303,
+      "beneficiario": "Q2818015F UNIVERSIDAD POLITECNICA DE MADRID",
       "nif": null,
-      "convocatoria": "CONVOCATORIA SUBVENCIONES PRIMEROS PASOS 2026",
-      "territorio": "VALENCIA",
-      "organo": "AYUNTAMIENTO DE VALENCIA",
+      "convocatoria": "CONV AYUDAS PARA EQUIPAM CIENTÍF-TÉCN DE REDLAB 2026 E INFRAESTR CM FEDER",
+      "territorio": "COMUNIDAD DE MADRID",
+      "organo": "CONSEJERÍA DE EDUCACIÓN, CIENCIA Y UNIVERSIDADES",
       "data_kind": "official",
-      "window": "2026-12-18 → 2026-12-21"
+      "window": "2026-12-19 → 2026-12-22"
     }
   ],
-  "top_contracts": [],
+  "top_contracts": [
+    {
+      "folder": "A/SER-038921/2026",
+      "title": "Atención a personas adultas con discapacidad intelectual afectadas de trastornos del espectro del autismo (2 lotes)",
+      "organo": "Consejería de Familia, Juventud y Asuntos Sociales",
+      "importe": 91284660.0,
+      "source_url": "https://contratos-publicos.comunidad.madrid/contrato-publico/atencion-personas-adultas-discapacidad-intelectual-afectadas-trastornos-espectro",
+      "data_kind": "official_sample"
+    },
+    {
+      "folder": "2026-43",
+      "title": "Es objeto del presente contrato la realización de las obras de remodelación y adecuación del Edificio CUB como edificio de investigación no experimental en el Parc Científic de Barcelona, comprendidas estas dentro del proyecto debidamente aprobado y en la memoria que acompañan la licitación. De este modo, la ejecución de las obras se llevará a cabo conforme al proyecto técnico aprobado, con el fin de entregar el edificio completamente acabado, equipado y en condiciones de plena operatividad y ocupación, de acuerdo con las especificaciones técnicas y funcionales establecidas. Estas obras son imprescindibles para la instalación de un importante centro de investigación, que impone a la Fundació Parc Científic de Barcelona la obligación tener finalizadas las obras antes del 30 de abril de 2028.",
+      "organo": "Fundació Parc Científic de Barcelona",
+      "importe": 6162899.34,
+      "source_url": "https://contractaciopublica.cat/ca/detall-publicacio/20261c05-3b5c-483c-9b8d-472a00be275d/300975261",
+      "data_kind": "official_sample"
+    },
+    {
+      "folder": "CONTR 2026 0000101382",
+      "title": "obra para la reforma de la aerobase las arenas en niebla (huelva)",
+      "organo": "Agencia de Emergencias de Andalucía",
+      "importe": 3983242.22,
+      "source_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1038796",
+      "data_kind": "official_sample"
+    },
+    {
+      "folder": "2026ST0147OB",
+      "title": "Obres relatives al projecte executiu d’impermeabilització de coberta, i el projecte executiu d’adequació al nou model i reparació de patologies de l’aparcament de Torrent de l’Olla",
+      "organo": "Barcelona de Serveis Municipals SA",
+      "importe": 3551551.85,
+      "source_url": "https://contractaciopublica.cat/ca/detall-publicacio/315f1ce8-46d1-4e10-a697-3f9063a60b20/300978130",
+      "data_kind": "official_sample"
+    },
+    {
+      "folder": "AIC.2026.OBR.01",
+      "title": "Ejecución de las obras de modificación del laboratorio de investigación de sistemas energéticos para vehículos eléctricos en la parcela 2A-3 del Complejo AIC en Boroa",
+      "organo": "Fundación AIC Automotive Intelligence Center -Comisión Ejecutiva",
+      "importe": 2191038.28,
+      "source_url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso776807/es_doc/index.html",
+      "data_kind": "official_sample"
+    },
+    {
+      "folder": "CONTR 2023 0000995033",
+      "title": "contrato basado en el acuerdo marco de suministro de energía eléctrica",
+      "organo": "Instituto Andaluz de Investigación y Formación Agraria, Pesquera, Alimentaria y de la Producción Ecológica. Servicios Centrales",
+      "importe": 2188932.79,
+      "source_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=599434",
+      "data_kind": "official_sample"
+    },
+    {
+      "folder": "2026AKN20006",
+      "title": "Control de accesos, socorrismo, servicio de impartición de actividades físicas, coordinación y dirección de programas,\nactividades y servicios, asesoramiento a la dirección técnica del Servicio Municipal de Actividad Física y deportes, servicio\nde orientación a la actividad física y servicios administrativos en las instalaciones deportivas municipales del\nAyuntamiento.",
+      "organo": "Ayuntamiento de Andoain-Pleno Municipal",
+      "importe": 2007918.24,
+      "source_url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso767376/es_doc/index.html",
+      "data_kind": "official_sample"
+    },
+    {
+      "folder": "2026/0004620",
+      "title": "Execució de les obres del Projecte de Revestiment de cunetes i implementació d'infraestructura per comunicacions. Any 2026, dividit en 3 lots",
+      "organo": "Diputació de Barcelona",
+      "importe": 1652871.81,
+      "source_url": "https://contractaciopublica.cat/ca/detall-publicacio/3c39623a-e5aa-4f3d-a7ac-80169032d678/300915352",
+      "data_kind": "official_sample"
+    },
+    {
+      "folder": "A/SER-021658/2026 (018/2027)",
+      "title": "Acogimiento Residencial de menores con necesidad de atención terapéutica intensiva (7plazas)",
+      "organo": "Consejería de Familia, Juventud y Asuntos Sociales",
+      "importe": 1445808.35,
+      "source_url": "https://contratos-publicos.comunidad.madrid/contrato-publico/acogimiento-residencial-menores-necesidad-atencion-terapeutica-intensiva-7plazas",
+      "data_kind": "official_sample"
+    },
+    {
+      "folder": "A/SUM-043021/2026",
+      "title": "Suministro de electrocardiógrafos e ITB digitales con destino a los centros dependientes de la Gerencia Asistencial de Atención Primaria del Servicio Madrileño de Salud.",
+      "organo": "Gerencia Asistencial de Atención Primaria",
+      "importe": 1385662.94,
+      "source_url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-electrocardiografos-e-itb-digitales-destino-centros-dependientes",
+      "data_kind": "official_sample"
+    },
+    {
+      "folder": "A/SUM-041720/2026",
+      "title": "A/SUM-041720/2026 Nuevo puesto de mando de CITRAM en la primera planta del edificio de Metro de Madrid sito en la Avenida de Asturias 4",
+      "organo": "Organismo Autónomo Consorcio Regional de Transportes Regulares de Madrid.",
+      "importe": 1370700.0,
+      "source_url": "https://contratos-publicos.comunidad.madrid/contrato-publico/asum-0417202026-nuevo-puesto-mando-citram-primera-planta-edificio-metro-madrid",
+      "data_kind": "official_sample"
+    },
+    {
+      "folder": "CS/AH02/1101483705/27/AMUP",
+      "title": "Subministrament de reactius i cessió d’equipament de cromatografia líquida d’ultra alt rendiment amb detecció UV i espectrometria per als laboratoris clínics de l’Hospital Universitari de Bellvitge",
+      "organo": "ICS - Hospital Universitari de Bellvitge",
+      "importe": 1139582.87,
+      "source_url": "https://contractaciopublica.cat/ca/detall-publicacio/966b4325-2bba-4bf7-9b52-ca95a5971736/300978328",
+      "data_kind": "official_sample"
+    },
+    {
+      "folder": "IT-2027-130",
+      "title": "Execució de les obres de rehabilitació energètica integral de la Comissaria de Mossos d'Esquadra de Figueres i Puigcerdà.",
+      "organo": "Departament d'Interior i Seguretat Pública",
+      "importe": 1060289.01,
+      "source_url": "https://contractaciopublica.cat/ca/detall-publicacio/51855ca4-4e63-41c8-b5b4-cf7a9342238c/300974222",
+      "data_kind": "official_sample"
+    },
+    {
+      "folder": "16132284",
+      "title": "Servei d’auscultació de carril mitjançant corrents induïdes i ultrasons",
+      "organo": "Ferrocarril Metropolità de Barcelona, SA",
+      "importe": 905980.81,
+      "source_url": "https://contractaciopublica.cat/ca/detall-publicacio/74e94fc8-dfec-4540-be1d-1a17b7ceb626/300978020",
+      "data_kind": "official_sample"
+    },
+    {
+      "folder": "IT-2027-23",
+      "title": "Servicio de mantenimiento de 17 embarcaciones y 9 motos náuticas de que dispone la Policía de la Generalitat – Mossos d'Esquadra, para el año 2027, dividido en 7 lotes",
+      "organo": "Departament d'Interior i Seguretat Pública",
+      "importe": 862474.83,
+      "source_url": "https://contractaciopublica.cat/ca/detall-publicacio/0d677445-74d1-4132-96ff-0c28bed453de/300978215",
+      "data_kind": "official_sample"
+    }
+  ],
   "top_encargos": [],
   "local": null,
   "local_analysis_summary": null,
-  "errors": [
-    "placsp: <urlopen error timed out>"
-  ],
+  "errors": [],
   "disclaimer": "Portada cacheada en GitHub. Navegación/búsqueda en vivo vía Cloudflare Worker. Concesión ≠ pago.",
   "site": "Lapsoe Machinery"
 }
