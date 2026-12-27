@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T11:30:11.883133Z",
+  "generated_at": "2026-12-27T11:38:07.034501Z",
   "generated_by": "github-actions",
   "architecture": {
     "homepage": "cached_highlights_on_github",
@@ -7,14 +7,14 @@
     "hosting_note": "PC apagado OK: Pages + Worker + caché en GitHub."
   },
   "bdns_totals": {
-    "convocatorias_total": 674353,
-    "concesiones_total": 33384741,
+    "convocatorias_total": 674358,
+    "concesiones_total": 33527391,
     "provenance": "BDNS API totalElements",
     "data_kind": "official"
   },
   "placsp_meta": {
-    "feed_updated": "2026-12-26T03:00:25.856+01:00",
-    "entries_sampled": 80,
+    "feed_updated": "2026-12-27T03:00:27.315+01:00",
+    "entries_sampled": 0,
     "provenance": "PLACSP Atom sindicacion_1044",
     "data_kind": "official_sample"
   },
@@ -22,7 +22,7 @@
     {
       "id": "bdns-universe",
       "eyebrow": "Universo BDNS · oficial",
-      "value_num": 33384741,
+      "value_num": 33527391,
       "value_kind": "number",
       "title": "concesiones de ayudas registradas",
       "note": "Metadato oficial totalElements",
@@ -32,328 +32,137 @@
     {
       "id": "top-grant-window",
       "eyebrow": "Ayuda más alta · últimos días",
-      "value_num": 343300,
+      "value_num": 3909.85,
       "value_kind": "euro",
-      "title": "BATTIA RECYCLING TECHNOLOGIES SL",
-      "note": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES · 2026-12-23 · concedido ≠ pagado",
-      "href": "/subvenciones/161454385",
+      "title": "S4833001C CEIP LAMIAKO HLHI",
+      "note": "LEIOA · 2026-12-24 · concedido ≠ pagado",
+      "href": "/subvenciones/161304932",
       "data_kind": "official"
-    },
-    {
-      "id": "top-contract-feed",
-      "eyebrow": "Contrato top · feed PLACSP",
-      "value_num": 29600000.0,
-      "value_kind": "euro",
-      "title": "Transports de Barcelona, SA",
-      "note": "Contracte relatiu al Subministrament de 37 autobusos articulats elèctrics de 18 metres amb estratègia de càrrega nocturn",
-      "href": "/contratos",
-      "data_kind": "official_sample"
     }
   ],
   "top_grants": [
     {
-      "id": 161454385,
-      "fecha": "2026-12-23",
-      "importe": 343300,
-      "beneficiario": "BATTIA RECYCLING TECHNOLOGIES SL",
-      "nif": "B22624738",
-      "convocatoria": "Resolución de 6 de abril de 2026 de la Presidencia del Centro para el Desarrollo Tecnológico y la Innovación E.P.E. (CDTI), por la que se aprueba la convocatoria para el año 2026 del procedimiento de concesión de ayudas Neotec",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
+      "id": 161304932,
+      "fecha": "2026-12-24",
+      "importe": 3909.85,
+      "beneficiario": "S4833001C CEIP LAMIAKO HLHI",
+      "nif": null,
+      "convocatoria": "SUBVENCION PARA LA APORTACIÓN OBJETIVA MINIMA PARA EL CURSO ESCOLAR 2026-2027 - COLEGIO TXOMIN ARESTI",
+      "territorio": "LEIOA",
+      "organo": "AYUNTAMIENTO DE LEIOA",
       "data_kind": "official",
-      "window": "2026-12-23 → 2026-12-26"
+      "window": "2026-12-24 → 2026-12-27"
     },
     {
-      "id": 161454367,
-      "fecha": "2026-12-23",
-      "importe": 343300,
-      "beneficiario": "RADICAL INSIGHT S.COOP.MAD.",
-      "nif": "F55385231",
-      "convocatoria": "Resolución de 6 de abril de 2026 de la Presidencia del Centro para el Desarrollo Tecnológico y la Innovación E.P.E. (CDTI), por la que se aprueba la convocatoria para el año 2026 del procedimiento de concesión de ayudas Neotec",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
+      "id": 161303928,
+      "fecha": "2026-12-24",
+      "importe": 3763.55,
+      "beneficiario": "S4833001C CEIP LAMIAKO HLHI",
+      "nif": null,
+      "convocatoria": "SUBVENCION PARA LA APORTACIÓN OBJETIVA MINIMA PARA EL CURSO ESCOLAR 2026-2027 - ALTZAGA IKASTOLA",
+      "territorio": "LEIOA",
+      "organo": "AYUNTAMIENTO DE LEIOA",
       "data_kind": "official",
-      "window": "2026-12-23 → 2026-12-26"
+      "window": "2026-12-24 → 2026-12-27"
     },
     {
-      "id": 161454158,
-      "fecha": "2026-12-23",
-      "importe": 343300,
-      "beneficiario": "LIMITLESS TECHNOLOGIES AND APPLICATIONS SL",
-      "nif": "B70633631",
-      "convocatoria": "Resolución de 6 de abril de 2026 de la Presidencia del Centro para el Desarrollo Tecnológico y la Innovación E.P.E. (CDTI), por la que se aprueba la convocatoria para el año 2026 del procedimiento de concesión de ayudas Neotec",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
+      "id": 161304931,
+      "fecha": "2026-12-24",
+      "importe": 2513.35,
+      "beneficiario": "S4833001C CEIP LAMIAKO HLHI",
+      "nif": null,
+      "convocatoria": "SUBVENCION PARA LA APORTACIÓN OBJETIVA MINIMA PARA EL CURSO ESCOLAR 2026-2027 - COLEGIO SAN BARTOLOME",
+      "territorio": "LEIOA",
+      "organo": "AYUNTAMIENTO DE LEIOA",
       "data_kind": "official",
-      "window": "2026-12-23 → 2026-12-26"
+      "window": "2026-12-24 → 2026-12-27"
     },
     {
-      "id": 161453863,
-      "fecha": "2026-12-23",
-      "importe": 343300,
-      "beneficiario": "LOBERA INGENIERIA SL",
-      "nif": "B75997692",
-      "convocatoria": "Resolución de 6 de abril de 2026 de la Presidencia del Centro para el Desarrollo Tecnológico y la Innovación E.P.E. (CDTI), por la que se aprueba la convocatoria para el año 2026 del procedimiento de concesión de ayudas Neotec",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
+      "id": 161305434,
+      "fecha": "2026-12-24",
+      "importe": 2332.4,
+      "beneficiario": "S4833001C CEIP LAMIAKO HLHI",
+      "nif": null,
+      "convocatoria": "SUBVENCION PARA LA APORTACIÓN OBJETIVA MINIMA PARA EL CURSO ESCOLAR 2026-2027 - INSTITUTO BARANDIARAN",
+      "territorio": "LEIOA",
+      "organo": "AYUNTAMIENTO DE LEIOA",
       "data_kind": "official",
-      "window": "2026-12-23 → 2026-12-26"
+      "window": "2026-12-24 → 2026-12-27"
     },
     {
-      "id": 161453211,
-      "fecha": "2026-12-23",
-      "importe": 343300,
-      "beneficiario": "SHINEPHI SL.",
-      "nif": "B22815625",
-      "convocatoria": "Resolución de 6 de abril de 2026 de la Presidencia del Centro para el Desarrollo Tecnológico y la Innovación E.P.E. (CDTI), por la que se aprueba la convocatoria para el año 2026 del procedimiento de concesión de ayudas Neotec",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
+      "id": 161304344,
+      "fecha": "2026-12-24",
+      "importe": 1901.55,
+      "beneficiario": "S4833001C CEIP LAMIAKO HLHI",
+      "nif": null,
+      "convocatoria": "SUBVENCION PARA LA APORTACIÓN OBJETIVA MINIMA PARA EL CURSO ESCOLAR 2026-2027 - COLEGIO ARTATZA-PINUETA",
+      "territorio": "LEIOA",
+      "organo": "AYUNTAMIENTO DE LEIOA",
       "data_kind": "official",
-      "window": "2026-12-23 → 2026-12-26"
+      "window": "2026-12-24 → 2026-12-27"
     },
     {
-      "id": 161453208,
-      "fecha": "2026-12-23",
-      "importe": 343300,
-      "beneficiario": "HIILI SL",
-      "nif": "B70759923",
-      "convocatoria": "Resolución de 6 de abril de 2026 de la Presidencia del Centro para el Desarrollo Tecnológico y la Innovación E.P.E. (CDTI), por la que se aprueba la convocatoria para el año 2026 del procedimiento de concesión de ayudas Neotec",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
+      "id": 161305939,
+      "fecha": "2026-12-24",
+      "importe": 1886.15,
+      "beneficiario": "S4833001C CEIP LAMIAKO HLHI",
+      "nif": null,
+      "convocatoria": "SUBVENCION PARA LA APORTACIÓN OBJETIVA MINIMA PARA EL CURSO ESCOLAR 2026-2027 - INSTITUTO ARTAZA-ROMO",
+      "territorio": "LEIOA",
+      "organo": "AYUNTAMIENTO DE LEIOA",
       "data_kind": "official",
-      "window": "2026-12-23 → 2026-12-26"
+      "window": "2026-12-24 → 2026-12-27"
     },
     {
-      "id": 161454331,
-      "fecha": "2026-12-23",
-      "importe": 335000,
-      "beneficiario": "RESIZES PLATFORM ENGINEERING SL",
-      "nif": "B55489710",
-      "convocatoria": "Resolución de 6 de abril de 2026 de la Presidencia del Centro para el Desarrollo Tecnológico y la Innovación E.P.E. (CDTI), por la que se aprueba la convocatoria para el año 2026 del procedimiento de concesión de ayudas Neotec",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
+      "id": 161306943,
+      "fecha": "2026-12-24",
+      "importe": 1612.95,
+      "beneficiario": "ASOCIACION DE PADRES Y MADRES DE ALUMNOS Y ALUMNAS DE ONDIZ",
+      "nif": "G48271167",
+      "convocatoria": "SUBVENCION PARA LA APORTACIÓN OBJETIVA MINIMA PARA EL CURSO ESCOLAR 2026-2027 - AMPA DE LA IKASTOLA ALTZAGA",
+      "territorio": "LEIOA",
+      "organo": "AYUNTAMIENTO DE LEIOA",
       "data_kind": "official",
-      "window": "2026-12-23 → 2026-12-26"
+      "window": "2026-12-24 → 2026-12-27"
     },
     {
-      "id": 161454325,
-      "fecha": "2026-12-23",
-      "importe": 335000,
-      "beneficiario": "SOMIA SOLUTIONS SL",
-      "nif": "B56990252",
-      "convocatoria": "Resolución de 6 de abril de 2026 de la Presidencia del Centro para el Desarrollo Tecnológico y la Innovación E.P.E. (CDTI), por la que se aprueba la convocatoria para el año 2026 del procedimiento de concesión de ayudas Neotec",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
+      "id": 161308963,
+      "fecha": "2026-12-24",
+      "importe": 1077.15,
+      "beneficiario": "ASOCIACION ARTATXO IKASLEEN GURASO ELKARTEA-ASOCIACION DE MA",
+      "nif": "G48661698",
+      "convocatoria": "SUBVENCION PARA LA APORTACIÓN OBJETIVA MINIMA PARA EL CURSO ESCOLAR 2026-2027 - AMPA DEL COLEGIO SAN BARTOLOME",
+      "territorio": "LEIOA",
+      "organo": "AYUNTAMIENTO DE LEIOA",
       "data_kind": "official",
-      "window": "2026-12-23 → 2026-12-26"
+      "window": "2026-12-24 → 2026-12-27"
     },
     {
-      "id": 161454068,
-      "fecha": "2026-12-23",
-      "importe": 335000,
-      "beneficiario": "FLAVII THERAPEUTICS SL",
-      "nif": "B23914096",
-      "convocatoria": "Resolución de 6 de abril de 2026 de la Presidencia del Centro para el Desarrollo Tecnológico y la Innovación E.P.E. (CDTI), por la que se aprueba la convocatoria para el año 2026 del procedimiento de concesión de ayudas Neotec",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
+      "id": 161308964,
+      "fecha": "2026-12-24",
+      "importe": 999.6,
+      "beneficiario": "ASOCIACION DE PADRES Y MADRES DE ALUMNOS Y ALUMNAS DEL INSTI",
+      "nif": "G48306120",
+      "convocatoria": "SUBVENCION PARA LA APORTACIÓN OBJETIVA MINIMA PARA EL CURSO ESCOLAR 2026-2027: AMPA DEL INSTITUTO BARANDIARAN",
+      "territorio": "LEIOA",
+      "organo": "AYUNTAMIENTO DE LEIOA",
       "data_kind": "official",
-      "window": "2026-12-23 → 2026-12-26"
+      "window": "2026-12-24 → 2026-12-27"
     },
     {
-      "id": 161453717,
-      "fecha": "2026-12-23",
-      "importe": 335000,
-      "beneficiario": "MORADA SEGURA SLL",
-      "nif": "B56661382",
-      "convocatoria": "Resolución de 6 de abril de 2026 de la Presidencia del Centro para el Desarrollo Tecnológico y la Innovación E.P.E. (CDTI), por la que se aprueba la convocatoria para el año 2026 del procedimiento de concesión de ayudas Neotec",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
+      "id": 161306945,
+      "fecha": "2026-12-24",
+      "importe": 814.95,
+      "beneficiario": "ASOCIACION ARTATXO IKASLEEN GURASO ELKARTEA-ASOCIACION DE MA",
+      "nif": "G48661698",
+      "convocatoria": "SUBVENCION PARA LA APORTACIÓN OBJETIVA MINIMA PARA EL CURSO ESCOLAR 2026-2027: AMPA DEL COLEGIO ARTAZA-PINUETA",
+      "territorio": "LEIOA",
+      "organo": "AYUNTAMIENTO DE LEIOA",
       "data_kind": "official",
-      "window": "2026-12-23 → 2026-12-26"
-    },
-    {
-      "id": 161453210,
-      "fecha": "2026-12-23",
-      "importe": 335000,
-      "beneficiario": "REPLY NEXT SL",
-      "nif": "B56656523",
-      "convocatoria": "Resolución de 6 de abril de 2026 de la Presidencia del Centro para el Desarrollo Tecnológico y la Innovación E.P.E. (CDTI), por la que se aprueba la convocatoria para el año 2026 del procedimiento de concesión de ayudas Neotec",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
-      "data_kind": "official",
-      "window": "2026-12-23 → 2026-12-26"
-    },
-    {
-      "id": 161453209,
-      "fecha": "2026-12-23",
-      "importe": 335000,
-      "beneficiario": "SMART SCOLIOSIS DEVELOPMENTS SL",
-      "nif": "B70736483",
-      "convocatoria": "Resolución de 6 de abril de 2026 de la Presidencia del Centro para el Desarrollo Tecnológico y la Innovación E.P.E. (CDTI), por la que se aprueba la convocatoria para el año 2026 del procedimiento de concesión de ayudas Neotec",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
-      "data_kind": "official",
-      "window": "2026-12-23 → 2026-12-26"
-    },
-    {
-      "id": 161453177,
-      "fecha": "2026-12-23",
-      "importe": 335000,
-      "beneficiario": "PRIBAI TECHNOLOGY SPAIN SL",
-      "nif": "B56550130",
-      "convocatoria": "Resolución de 6 de abril de 2026 de la Presidencia del Centro para el Desarrollo Tecnológico y la Innovación E.P.E. (CDTI), por la que se aprueba la convocatoria para el año 2026 del procedimiento de concesión de ayudas Neotec",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
-      "data_kind": "official",
-      "window": "2026-12-23 → 2026-12-26"
-    },
-    {
-      "id": 161454369,
-      "fecha": "2026-12-23",
-      "importe": 334938,
-      "beneficiario": "YOUR TECH TRIBE SL",
-      "nif": "B56690555",
-      "convocatoria": "Resolución de 6 de abril de 2026 de la Presidencia del Centro para el Desarrollo Tecnológico y la Innovación E.P.E. (CDTI), por la que se aprueba la convocatoria para el año 2026 del procedimiento de concesión de ayudas Neotec",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
-      "data_kind": "official",
-      "window": "2026-12-23 → 2026-12-26"
-    },
-    {
-      "id": 161454415,
-      "fecha": "2026-12-23",
-      "importe": 334779,
-      "beneficiario": "ARQUEA BIOLOGICAL INNOVATIONS SL",
-      "nif": "B70809892",
-      "convocatoria": "Resolución de 6 de abril de 2026 de la Presidencia del Centro para el Desarrollo Tecnológico y la Innovación E.P.E. (CDTI), por la que se aprueba la convocatoria para el año 2026 del procedimiento de concesión de ayudas Neotec",
-      "territorio": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-      "organo": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
-      "data_kind": "official",
-      "window": "2026-12-23 → 2026-12-26"
+      "window": "2026-12-24 → 2026-12-27"
     }
   ],
-  "top_contracts": [
-    {
-      "folder": "16140367",
-      "title": "Contracte relatiu al Subministrament de 37 autobusos articulats elèctrics de 18 metres amb estratègia de càrrega nocturna.",
-      "organo": "Transports de Barcelona, SA",
-      "importe": 29600000.0,
-      "source_url": "https://contractaciopublica.cat/ca/detall-publicacio/83c319b0-48ea-4e64-b068-c9d1d6cdaaad/300982409",
-      "data_kind": "official_sample"
-    },
-    {
-      "folder": "CONTR 2026 0000387029",
-      "title": "764/ise/2026/se. servicio transporte escolar más de 9 plazas sevilla",
-      "organo": "Agencia Pública Andaluza de Educación",
-      "importe": 17664466.4,
-      "source_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039449",
-      "data_kind": "official_sample"
-    },
-    {
-      "folder": "P20024562",
-      "title": "Obra de instalaciones eléctricas y equipos de la Variante del Topo",
-      "organo": "Euskal Trenbide Sarea-Comisión Delegada en Materia de Contratación de ETS",
-      "importe": 15453197.87,
-      "source_url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso427253/es_doc/index.html",
-      "data_kind": "official_sample"
-    },
-    {
-      "folder": "16140843",
-      "title": "Contracte relatiu al Subministrament de 19 autobusos estàndard elèctrics de 12 metres amb estratègia de càrrega nocturna",
-      "organo": "Transports de Barcelona, SA",
-      "importe": 10640000.0,
-      "source_url": "https://contractaciopublica.cat/ca/detall-publicacio/b9dbb8b0-5836-4f27-b6ed-0a17f2c0c8bb/300982411",
-      "data_kind": "official_sample"
-    },
-    {
-      "folder": "015_P2600160",
-      "title": "Contracte de sevreis per a la gestió del servei d'àpats en companyia adraçat a persones grans a la ciutat de Barcelona, amb mesures de contractació pública sostenible.",
-      "organo": "Institut Municipal de Serveis Socials",
-      "importe": 8118463.8,
-      "source_url": "https://contractaciopublica.cat/ca/detall-publicacio/63726c76-dd78-4f72-b7f1-56ebdfb4d530/300982396",
-      "data_kind": "official_sample"
-    },
-    {
-      "folder": "CONTR 2020 0000709387",
-      "title": "Proy. y Obra Colector de Saneam. Medio Andarax y Remod. EDAR Alhama Almería",
-      "organo": "Consejería de Agricultura, Ganadería, Pesca y Desarrollo Sostenible. Dirección General de Infraestructuras del Agua (En Transición)",
-      "importe": 6837520.38,
-      "source_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=000000274902",
-      "data_kind": "official_sample"
-    },
-    {
-      "folder": "CONTR 2026 0000369415",
-      "title": "556/ise/2026/ca-servicio transporte escolar mas 9 plazas fe",
-      "organo": "Agencia Pública Andaluza de Educación",
-      "importe": 6524817.6,
-      "source_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039412",
-      "data_kind": "official_sample"
-    },
-    {
-      "folder": "2026CO0068SU",
-      "title": "L’objecte d’aquesta contractació és disposar del subministrament de tot el vestuari de tots els col·lectius de treballadors de BSM i CBSA, així com de un servei de gestió centralitzada de tots els subministraments, les tasques principals del qual són l’emmagatzemament dels estocs, el servei de proximitat i la logística de distribució.",
-      "organo": "Barcelona de Serveis Municipals SA",
-      "importe": 5611585.6,
-      "source_url": "https://contractaciopublica.cat/ca/detall-publicacio/f063c697-f83f-4c15-988d-15d96025a6ae/300982306",
-      "data_kind": "official_sample"
-    },
-    {
-      "folder": "CTTI-2026-224",
-      "title": "CTTI-2026-224\nServei de desplegament de nous projectes sota demanda i evolució dels serveis de col·laboració, computació, emmagatzematge i govern dedicats, , basat en l’acord marc de qualitat en la provisió de serveis a l’usuari de la Generalitat de Catalunya (CTTI-2020-253), que inclou:\n•La gestió de les plataformes computació, col·laboració i emmagatzematge\n•L’administració, operació i manteniment dels serveis de continuïtat\n•La gestió i implantació dels projectes de millora i evolució tecnològica",
-      "organo": "Centre de Telecomunicacions i Tecnologies de la Informació de la Generalitat de Catalunya (CTTI)",
-      "importe": 3331745.0,
-      "source_url": "https://contractaciopublica.cat/ca/detall-publicacio/b18da825-4886-4e93-a7a7-75ddb4d6332b/300982236",
-      "data_kind": "official_sample"
-    },
-    {
-      "folder": "HM-2026-360",
-      "title": "Subministrament, muntatge, instal·lació i posada en funcionament de l’equipament de les 8 sales d’endoscòpies i 2 sales d’endoscòpia, necessaris per al Servei d’Endoscòpies al nou Edifici C (anomenat B2 en fase d’obres) d’ampliació de l’Hospital del Mar, centre del Consorci Mar Parc de Salut de Barcelona, segons característiques tècniques i condicions definides al Plec de prescripcions tècniques de la licitació.",
-      "organo": "Consorci Mar Parc de Salut de Barcelona",
-      "importe": 2051742.32,
-      "source_url": "https://contractaciopublica.cat/ca/detall-publicacio/88e64cd6-cece-47ba-abf5-ec1dd04f9fb0/300966113",
-      "data_kind": "official_sample"
-    },
-    {
-      "folder": "P20025374",
-      "title": "Servicio de mantenimiento de jardinería para las líneas tranviarias de ETS",
-      "organo": "Euskal Trenbide Sarea-Comisión Delegada en Materia de Contratación de ETS",
-      "importe": 1001968.16,
-      "source_url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso506013/es_doc/index.html",
-      "data_kind": "official_sample"
-    },
-    {
-      "folder": "1403-486-2025",
-      "title": "Servicio de limpieza de los edificios y las instalaciones municipales",
-      "organo": "Ajuntament de Begues",
-      "importe": 981721.77,
-      "source_url": "https://contractaciopublica.cat/ca/detall-publicacio/75c632a6-58c0-4ea6-aea6-32f2b5b710a1/300982103",
-      "data_kind": "official_sample"
-    },
-    {
-      "folder": "P20025281",
-      "title": "Servicio para la redacción del proyecto constructivo de ampliación del tranvía de Bilbao a Zorrotzaurre",
-      "organo": "Euskal Trenbide Sarea-Comisión Delegada en Materia de Contratación de ETS",
-      "importe": 950000.0,
-      "source_url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso501744/es_doc/index.html",
-      "data_kind": "official_sample"
-    },
-    {
-      "folder": "P20023761",
-      "title": "Servicio para la redacción del Proyecto Constructivo de la Línea 4 y zona sur del ferrocarril metropolitano de Bilbao",
-      "organo": "Euskal Trenbide Sarea-Comisión Delegada en Materia de Contratación de ETS",
-      "importe": 950000.0,
-      "source_url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso357077/es_doc/index.html",
-      "data_kind": "official_sample"
-    },
-    {
-      "folder": "P20024519",
-      "title": "Servicio para la inspección y gestión periódica de los elementos geotécnicos de la plataforma a cielo abierto de la red ferroviaria de Euskal Trenbide Sarea",
-      "organo": "Euskal Trenbide Sarea-Comisión Delegada en Materia de Contratación de ETS",
-      "importe": 779362.0,
-      "source_url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso463152/es_doc/index.html",
-      "data_kind": "official_sample"
-    }
-  ],
+  "top_contracts": [],
   "top_encargos": [],
   "local": null,
   "local_analysis_summary": null,
