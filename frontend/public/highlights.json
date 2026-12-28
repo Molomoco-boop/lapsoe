@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T11:38:07.034501Z",
+  "generated_at": "2026-12-28T13:57:50.306983Z",
   "generated_by": "github-actions",
   "architecture": {
     "homepage": "cached_highlights_on_github",
@@ -7,14 +7,14 @@
     "hosting_note": "PC apagado OK: Pages + Worker + caché en GitHub."
   },
   "bdns_totals": {
-    "convocatorias_total": 674358,
-    "concesiones_total": 33527391,
+    "convocatorias_total": 674364,
+    "concesiones_total": 33605638,
     "provenance": "BDNS API totalElements",
     "data_kind": "official"
   },
   "placsp_meta": {
-    "feed_updated": "2026-12-27T03:00:27.315+01:00",
-    "entries_sampled": 0,
+    "feed_updated": "2026-12-28T03:00:30.821+01:00",
+    "entries_sampled": 16,
     "provenance": "PLACSP Atom sindicacion_1044",
     "data_kind": "official_sample"
   },
@@ -22,7 +22,7 @@
     {
       "id": "bdns-universe",
       "eyebrow": "Universo BDNS · oficial",
-      "value_num": 33527391,
+      "value_num": 33605638,
       "value_kind": "number",
       "title": "concesiones de ayudas registradas",
       "note": "Metadato oficial totalElements",
@@ -30,139 +30,139 @@
       "data_kind": "official"
     },
     {
-      "id": "top-grant-window",
-      "eyebrow": "Ayuda más alta · últimos días",
-      "value_num": 3909.85,
+      "id": "top-contract-feed",
+      "eyebrow": "Contrato top · feed PLACSP",
+      "value_num": 7215944.58,
       "value_kind": "euro",
-      "title": "S4833001C CEIP LAMIAKO HLHI",
-      "note": "LEIOA · 2026-12-24 · concedido ≠ pagado",
-      "href": "/subvenciones/161304932",
-      "data_kind": "official"
+      "title": "Agencia de Vivienda y Rehabilitación de Andalucía (AVRA)",
+      "note": "50 viviendas protegidas rgv y anejos vinculados en c/cerrojo 28. málaga",
+      "href": "/contratos",
+      "data_kind": "official_sample"
     }
   ],
-  "top_grants": [
+  "top_grants": [],
+  "top_contracts": [
     {
-      "id": 161304932,
-      "fecha": "2026-12-24",
-      "importe": 3909.85,
-      "beneficiario": "S4833001C CEIP LAMIAKO HLHI",
-      "nif": null,
-      "convocatoria": "SUBVENCION PARA LA APORTACIÓN OBJETIVA MINIMA PARA EL CURSO ESCOLAR 2026-2027 - COLEGIO TXOMIN ARESTI",
-      "territorio": "LEIOA",
-      "organo": "AYUNTAMIENTO DE LEIOA",
-      "data_kind": "official",
-      "window": "2026-12-24 → 2026-12-27"
+      "folder": "CONTR 2026 0000133421",
+      "title": "50 viviendas protegidas rgv y anejos vinculados en c/cerrojo 28. málaga",
+      "organo": "Agencia de Vivienda y Rehabilitación de Andalucía (AVRA)",
+      "importe": 7215944.58,
+      "source_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=944692",
+      "data_kind": "official_sample"
     },
     {
-      "id": 161303928,
-      "fecha": "2026-12-24",
-      "importe": 3763.55,
-      "beneficiario": "S4833001C CEIP LAMIAKO HLHI",
-      "nif": null,
-      "convocatoria": "SUBVENCION PARA LA APORTACIÓN OBJETIVA MINIMA PARA EL CURSO ESCOLAR 2026-2027 - ALTZAGA IKASTOLA",
-      "territorio": "LEIOA",
-      "organo": "AYUNTAMIENTO DE LEIOA",
-      "data_kind": "official",
-      "window": "2026-12-24 → 2026-12-27"
+      "folder": "1004_0005-CP01-2026-000256",
+      "title": "NAVARRO VILLOSLADA_Contrato de obras de ampliación de ala sur",
+      "organo": "el director general de Infraestructuras, Digitalización y Servicios Educativos",
+      "importe": 639949.29,
+      "source_url": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=261223133908F9E49AC3",
+      "data_kind": "official_sample"
     },
     {
-      "id": 161304931,
-      "fecha": "2026-12-24",
-      "importe": 2513.35,
-      "beneficiario": "S4833001C CEIP LAMIAKO HLHI",
-      "nif": null,
-      "convocatoria": "SUBVENCION PARA LA APORTACIÓN OBJETIVA MINIMA PARA EL CURSO ESCOLAR 2026-2027 - COLEGIO SAN BARTOLOME",
-      "territorio": "LEIOA",
-      "organo": "AYUNTAMIENTO DE LEIOA",
-      "data_kind": "official",
-      "window": "2026-12-24 → 2026-12-27"
+      "folder": "2026/99",
+      "title": "L’objecte del contracte és l’execució de les obres del Projecte bàsic i d’execució per a la integració de l’espai del Camp Municipal d’Esports de Riba-roja d’Ebre, fase II, al carrer Casetes, 21. Comprèn les unitats pendents, els acabats dels edificis de serveis i magatzems, paviments, instal·lacions, connexions, jardineria i equipaments i les adaptacions definides en el projecte de setembre de 2026, partint de l’obra realment executada. No inclou la nova execució ni l’abonament duplicat d’unitats o materials ja incorporats o satisfets en el contracte anterior.",
+      "organo": "Ajuntament de Riba-roja d'Ebre",
+      "importe": 318049.14,
+      "source_url": "https://contractaciopublica.cat/ca/detall-publicacio/855b62a6-d80f-49ec-b878-63ac841efdbc/300982610",
+      "data_kind": "official_sample"
     },
     {
-      "id": 161305434,
-      "fecha": "2026-12-24",
-      "importe": 2332.4,
-      "beneficiario": "S4833001C CEIP LAMIAKO HLHI",
-      "nif": null,
-      "convocatoria": "SUBVENCION PARA LA APORTACIÓN OBJETIVA MINIMA PARA EL CURSO ESCOLAR 2026-2027 - INSTITUTO BARANDIARAN",
-      "territorio": "LEIOA",
-      "organo": "AYUNTAMIENTO DE LEIOA",
-      "data_kind": "official",
-      "window": "2026-12-24 → 2026-12-27"
+      "folder": "21/2026",
+      "title": "L’objecte d’aquest contracte és el servei de neteja dels edificis propietat de l’Institut Català de Finances (ICF, en endavant), respectivament situats a Gran Via de les Corts Catalanes 635 i a Via Augusta 252 de Barcelona, segons l’establert al Plec de Prescripcions tècniques i mitjançant contractació basada en el lot 3 de l’Acord marc de la Comissió Central de Subministraments (CCS) dels serveis de neteja (Exp. CCS 2026-2).",
+      "organo": "Institut Català de Finances (ICF)",
+      "importe": 229966.12,
+      "source_url": "https://contractaciopublica.cat/ca/detall-publicacio/ae8c0e7f-4272-4622-9fe6-c04c0a9eb224/300982611",
+      "data_kind": "official_sample"
     },
     {
-      "id": 161304344,
-      "fecha": "2026-12-24",
-      "importe": 1901.55,
-      "beneficiario": "S4833001C CEIP LAMIAKO HLHI",
-      "nif": null,
-      "convocatoria": "SUBVENCION PARA LA APORTACIÓN OBJETIVA MINIMA PARA EL CURSO ESCOLAR 2026-2027 - COLEGIO ARTATZA-PINUETA",
-      "territorio": "LEIOA",
-      "organo": "AYUNTAMIENTO DE LEIOA",
-      "data_kind": "official",
-      "window": "2026-12-24 → 2026-12-27"
+      "folder": "2026_25 CON X2026002573",
+      "title": "Els projectes contemplen les accions necessàries per adequar els equipaments, i adaptar-los a la normativa vigent que els hi és d’aplicació pel que fa a la prevenció d’incendis en la sala polivalent, i pel que fa al reglament electrotècnic de baixa tensió per a la totalitat del recinte de la Rogelio Rojo.",
+      "organo": "Ajuntament de Masquefa",
+      "importe": 180723.71,
+      "source_url": "https://contractaciopublica.cat/ca/detall-publicacio/4ba3e5aa-6a0a-407a-9743-229e568fd459/300981305",
+      "data_kind": "official_sample"
     },
     {
-      "id": 161305939,
-      "fecha": "2026-12-24",
-      "importe": 1886.15,
-      "beneficiario": "S4833001C CEIP LAMIAKO HLHI",
-      "nif": null,
-      "convocatoria": "SUBVENCION PARA LA APORTACIÓN OBJETIVA MINIMA PARA EL CURSO ESCOLAR 2026-2027 - INSTITUTO ARTAZA-ROMO",
-      "territorio": "LEIOA",
-      "organo": "AYUNTAMIENTO DE LEIOA",
-      "data_kind": "official",
-      "window": "2026-12-24 → 2026-12-27"
+      "folder": "2023-0-24",
+      "title": "Servicio de mantenimiento de todos los aparatos elevadores y escaleras mecánicas marca KONE instalados en el edificio del Centro de Actividades Ambulatorias, perteneciente al Hospital Universitario 12 de Octubre.",
+      "organo": "Hospital Universitario 12 de Octubre",
+      "importe": 118195.0,
+      "source_url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-mantenimiento-todos-aparatos-elevadores-escaleras-mecanicas-marca-kone",
+      "data_kind": "official_sample"
     },
     {
-      "id": 161306943,
-      "fecha": "2026-12-24",
-      "importe": 1612.95,
-      "beneficiario": "ASOCIACION DE PADRES Y MADRES DE ALUMNOS Y ALUMNAS DE ONDIZ",
-      "nif": "G48271167",
-      "convocatoria": "SUBVENCION PARA LA APORTACIÓN OBJETIVA MINIMA PARA EL CURSO ESCOLAR 2026-2027 - AMPA DE LA IKASTOLA ALTZAGA",
-      "territorio": "LEIOA",
-      "organo": "AYUNTAMIENTO DE LEIOA",
-      "data_kind": "official",
-      "window": "2026-12-24 → 2026-12-27"
+      "folder": "8040_ 362912W",
+      "title": "Suministroy montaje de nuevo sistema de juegos infantiles en varios emplazamientos de Murchante",
+      "organo": "Alcalde del Ayuntamiento de Murchante",
+      "importe": 117000.0,
+      "source_url": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=261218142904C421E83E",
+      "data_kind": "official_sample"
     },
     {
-      "id": 161308963,
-      "fecha": "2026-12-24",
-      "importe": 1077.15,
-      "beneficiario": "ASOCIACION ARTATXO IKASLEEN GURASO ELKARTEA-ASOCIACION DE MA",
-      "nif": "G48661698",
-      "convocatoria": "SUBVENCION PARA LA APORTACIÓN OBJETIVA MINIMA PARA EL CURSO ESCOLAR 2026-2027 - AMPA DEL COLEGIO SAN BARTOLOME",
-      "territorio": "LEIOA",
-      "organo": "AYUNTAMIENTO DE LEIOA",
-      "data_kind": "official",
-      "window": "2026-12-24 → 2026-12-27"
+      "folder": "X2025000084",
+      "title": "Obres de Pavimentació d'un tram del camí de Milany i d'un tram del Camí de Sant Bartomeu de Covildases",
+      "organo": "Ajuntament de Vidrà",
+      "importe": 91044.25,
+      "source_url": "https://contractaciopublica.cat/ca/detall-publicacio/265480c2-77ab-47a0-97fb-1dffde911921/300949189",
+      "data_kind": "official_sample"
     },
     {
-      "id": 161308964,
-      "fecha": "2026-12-24",
-      "importe": 999.6,
-      "beneficiario": "ASOCIACION DE PADRES Y MADRES DE ALUMNOS Y ALUMNAS DEL INSTI",
-      "nif": "G48306120",
-      "convocatoria": "SUBVENCION PARA LA APORTACIÓN OBJETIVA MINIMA PARA EL CURSO ESCOLAR 2026-2027: AMPA DEL INSTITUTO BARANDIARAN",
-      "territorio": "LEIOA",
-      "organo": "AYUNTAMIENTO DE LEIOA",
-      "data_kind": "official",
-      "window": "2026-12-24 → 2026-12-27"
+      "folder": "5041/2026",
+      "title": "L’objecte del contractes es la contractació del subministrament de llicències en modalitat SaaS del programari de gestió de Recursos humans, GC-Epsilon i del portal del empleat, un servei de suport a l’usuari (SAU) de 8h anuals, 3 cursos UFC, així com un servei de suport estès en forma de bossa de 50 jornades anuals (de 7 hores/jornada), per a la migració e implantació al SaaS, configuració de la GT del producte d’acord a les necessitats pròpies de l’Ajuntament de Vandellòs i l’Hospitalet de l’Infant.",
+      "organo": "Ajuntament de Vandellòs i l'Hospitalet de l'Infant",
+      "importe": 77585.5,
+      "source_url": "https://contractaciopublica.cat/ca/detall-publicacio/f401a270-068d-4470-b95d-a2569ded9b1e/300982609",
+      "data_kind": "official_sample"
     },
     {
-      "id": 161306945,
-      "fecha": "2026-12-24",
-      "importe": 814.95,
-      "beneficiario": "ASOCIACION ARTATXO IKASLEEN GURASO ELKARTEA-ASOCIACION DE MA",
-      "nif": "G48661698",
-      "convocatoria": "SUBVENCION PARA LA APORTACIÓN OBJETIVA MINIMA PARA EL CURSO ESCOLAR 2026-2027: AMPA DEL COLEGIO ARTAZA-PINUETA",
-      "territorio": "LEIOA",
-      "organo": "AYUNTAMIENTO DE LEIOA",
-      "data_kind": "official",
-      "window": "2026-12-24 → 2026-12-27"
+      "folder": "8363_1/2026",
+      "title": "Licitación obras de renovación de la cubierta de la casa concejil de Baríndano.",
+      "organo": "JUNTA CONCEJIL DE BARINDANO",
+      "importe": 57505.03,
+      "source_url": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=2612272120300FE6B905",
+      "data_kind": "official_sample"
+    },
+    {
+      "folder": "2026ENP001",
+      "title": "Servicios de consultoría especializada para el desarrollo del Programa Tolosaldea Digitala",
+      "organo": "Tolosaldea Garatzen, S.A.-Consejo de Administración de la Sociedad",
+      "importe": 53000.0,
+      "source_url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso772063/es_doc/index.html",
+      "data_kind": "official_sample"
+    },
+    {
+      "folder": "0817530/2027/01",
+      "title": "Servei de neteja de l’Institut Bruguers de Gavà",
+      "organo": "Departament d'Educació i Formació Professional",
+      "importe": 45249.75,
+      "source_url": "https://contractaciopublica.cat/ca/detall-publicacio/08e09df4-1f32-429d-875f-a79c269ff27f/300982617",
+      "data_kind": "official_sample"
+    },
+    {
+      "folder": "2752/2026",
+      "title": "Subministrament i instal·lació d'un teló (cortina) tallafocs tèxtil, amb classificació al foc EI-120 (o superior) i sistema d'irrigació, en substitució del teló tallafocs actual del Teatre del Centre Cultural Infant Pere, que es troba espatllat i fora de servei, d'acord amb la forma, l'abast, les condicions i l'extensió que es determinin en el plec de prescripcions tècniques",
+      "organo": "Ajuntament de Vandellòs i l'Hospitalet de l'Infant",
+      "importe": 31400.0,
+      "source_url": "https://contractaciopublica.cat/ca/detall-publicacio/865061e8-0412-4484-ba01-979f01302cd7/300982608",
+      "data_kind": "official_sample"
+    },
+    {
+      "folder": "27/2026",
+      "title": "L’objecte del contracte el constitueix la prestació dels serveis de corredoria d’assegurances per al Grup l’Institut Català de Finances i les empreses i entitats en les quals participa en el 100% del capital social, segons les característiques i requisits descrits al Plec de Prescripcions Tècniques.",
+      "organo": "Institut Català de Finances (ICF)",
+      "importe": 22500.0,
+      "source_url": "https://contractaciopublica.cat/ca/detall-publicacio/95992f24-e8e8-456a-ac7d-9ae5ccd6655a/300982614",
+      "data_kind": "official_sample"
+    },
+    {
+      "folder": "8350_AB.12.2026",
+      "title": "Contrato de servicios de limpieza UAT Pamplona",
+      "organo": "FUNDACIÓN GIZAIN",
+      "importe": 4180.3,
+      "source_url": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=26122409015099C2C702",
+      "data_kind": "official_sample"
     }
   ],
-  "top_contracts": [],
   "top_encargos": [],
   "local": null,
   "local_analysis_summary": null,
