@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T13:57:50.306983Z",
+  "generated_at": "2026-12-29T13:21:44.664514Z",
   "generated_by": "github-actions",
   "architecture": {
     "homepage": "cached_highlights_on_github",
@@ -7,14 +7,14 @@
     "hosting_note": "PC apagado OK: Pages + Worker + caché en GitHub."
   },
   "bdns_totals": {
-    "convocatorias_total": 674364,
-    "concesiones_total": 33605638,
+    "convocatorias_total": 674872,
+    "concesiones_total": 33728322,
     "provenance": "BDNS API totalElements",
     "data_kind": "official"
   },
   "placsp_meta": {
-    "feed_updated": "2026-12-28T03:00:30.821+01:00",
-    "entries_sampled": 16,
+    "feed_updated": "2026-12-29T03:00:36.637+01:00",
+    "entries_sampled": 17,
     "provenance": "PLACSP Atom sindicacion_1044",
     "data_kind": "official_sample"
   },
@@ -22,7 +22,7 @@
     {
       "id": "bdns-universe",
       "eyebrow": "Universo BDNS · oficial",
-      "value_num": 33605638,
+      "value_num": 33728322,
       "value_kind": "number",
       "title": "concesiones de ayudas registradas",
       "note": "Metadato oficial totalElements",
@@ -30,136 +30,327 @@
       "data_kind": "official"
     },
     {
+      "id": "top-grant-window",
+      "eyebrow": "Ayuda más alta · últimos días",
+      "value_num": 9118055,
+      "value_kind": "euro",
+      "title": "Q2801528G MANCOMUNIDAD DEL ESTE",
+      "note": "COMUNIDAD DE MADRID · 2026-12-28 · concedido ≠ pagado",
+      "href": "/subvenciones/161853706",
+      "data_kind": "official"
+    },
+    {
       "id": "top-contract-feed",
       "eyebrow": "Contrato top · feed PLACSP",
-      "value_num": 7215944.58,
+      "value_num": 633364263.35,
       "value_kind": "euro",
-      "title": "Agencia de Vivienda y Rehabilitación de Andalucía (AVRA)",
-      "note": "50 viviendas protegidas rgv y anejos vinculados en c/cerrojo 28. málaga",
+      "title": "Agencia de Contratación Sanitaria de la Comunidad de Madrid",
+      "note": "Contrato de obras para la ejecución de la fase 1 y fase 2 de la reforma integral del Hospital Universitario la Paz",
       "href": "/contratos",
       "data_kind": "official_sample"
     }
   ],
-  "top_grants": [],
+  "top_grants": [
+    {
+      "id": 161853706,
+      "fecha": "2026-12-28",
+      "importe": 9118055,
+      "beneficiario": "Q2801528G MANCOMUNIDAD DEL ESTE",
+      "nif": null,
+      "convocatoria": "CONVENIO MANCOMUNIDAD ESTE CONST. COMPLEJO RECICLAJE LOECHES 2026-2029",
+      "territorio": "COMUNIDAD DE MADRID",
+      "organo": "CONSEJERÍA DE MEDIO AMBIENTE, AGRICULTURA E INTERIOR",
+      "data_kind": "official",
+      "window": "2026-12-26 → 2026-12-29"
+    },
+    {
+      "id": 161853730,
+      "fecha": "2026-12-28",
+      "importe": 500000,
+      "beneficiario": "P2817500H AYTO. DE VILLAMANTILLA",
+      "nif": null,
+      "convocatoria": "Sub.  directas munI. sierra oeste inve. mun para normalidad economica",
+      "territorio": "COMUNIDAD DE MADRID",
+      "organo": "CONSEJERÍA DE PRESIDENCIA, JUSTICIA Y ADMINISTRACIÓN LOCAL",
+      "data_kind": "official",
+      "window": "2026-12-26 → 2026-12-29"
+    },
+    {
+      "id": 161853729,
+      "fecha": "2026-12-28",
+      "importe": 500000,
+      "beneficiario": "P2817100G AYTO. DE VILLA DEL PRADO",
+      "nif": null,
+      "convocatoria": "Sub.  directas munI. sierra oeste inve. mun para normalidad economica",
+      "territorio": "COMUNIDAD DE MADRID",
+      "organo": "CONSEJERÍA DE PRESIDENCIA, JUSTICIA Y ADMINISTRACIÓN LOCAL",
+      "data_kind": "official",
+      "window": "2026-12-26 → 2026-12-29"
+    },
+    {
+      "id": 161853728,
+      "fecha": "2026-12-28",
+      "importe": 500000,
+      "beneficiario": "P2816000J AYTO DE VALDEMORILLO",
+      "nif": null,
+      "convocatoria": "Sub.  directas munI. sierra oeste inve. mun para normalidad economica",
+      "territorio": "COMUNIDAD DE MADRID",
+      "organo": "CONSEJERÍA DE PRESIDENCIA, JUSTICIA Y ADMINISTRACIÓN LOCAL",
+      "data_kind": "official",
+      "window": "2026-12-26 → 2026-12-29"
+    },
+    {
+      "id": 161853727,
+      "fecha": "2026-12-28",
+      "importe": 500000,
+      "beneficiario": "P2805400E AYTO DE EL ESCORIAL",
+      "nif": null,
+      "convocatoria": "Sub.  directas munI. sierra oeste inve. mun para normalidad economica",
+      "territorio": "COMUNIDAD DE MADRID",
+      "organo": "CONSEJERÍA DE PRESIDENCIA, JUSTICIA Y ADMINISTRACIÓN LOCAL",
+      "data_kind": "official",
+      "window": "2026-12-26 → 2026-12-29"
+    },
+    {
+      "id": 161853726,
+      "fecha": "2026-12-28",
+      "importe": 500000,
+      "beneficiario": "P2803700J AYTO DE CENICIENTOS",
+      "nif": null,
+      "convocatoria": "Sub.  directas munI. sierra oeste inve. mun para normalidad economica",
+      "territorio": "COMUNIDAD DE MADRID",
+      "organo": "CONSEJERÍA DE PRESIDENCIA, JUSTICIA Y ADMINISTRACIÓN LOCAL",
+      "data_kind": "official",
+      "window": "2026-12-26 → 2026-12-29"
+    },
+    {
+      "id": 161853722,
+      "fecha": "2026-12-28",
+      "importe": 500000,
+      "beneficiario": "P2810900G AYTO DE PELAYOS DE LA PRESA",
+      "nif": null,
+      "convocatoria": "Sub.  directas munI. sierra oeste inve. mun para normalidad economica",
+      "territorio": "COMUNIDAD DE MADRID",
+      "organo": "CONSEJERÍA DE PRESIDENCIA, JUSTICIA Y ADMINISTRACIÓN LOCAL",
+      "data_kind": "official",
+      "window": "2026-12-26 → 2026-12-29"
+    },
+    {
+      "id": 161853721,
+      "fecha": "2026-12-28",
+      "importe": 500000,
+      "beneficiario": "P2809900J AYTO DE NAVAS DEL REY",
+      "nif": null,
+      "convocatoria": "Sub.  directas munI. sierra oeste inve. mun para normalidad economica",
+      "territorio": "COMUNIDAD DE MADRID",
+      "organo": "CONSEJERÍA DE PRESIDENCIA, JUSTICIA Y ADMINISTRACIÓN LOCAL",
+      "data_kind": "official",
+      "window": "2026-12-26 → 2026-12-29"
+    },
+    {
+      "id": 161853719,
+      "fecha": "2026-12-28",
+      "importe": 500000,
+      "beneficiario": "P2812500C AYTO DE ROBLEDO DE CHAVELA",
+      "nif": null,
+      "convocatoria": "Sub.  directas munI. sierra oeste inve. mun para normalidad economica",
+      "territorio": "COMUNIDAD DE MADRID",
+      "organo": "CONSEJERÍA DE PRESIDENCIA, JUSTICIA Y ADMINISTRACIÓN LOCAL",
+      "data_kind": "official",
+      "window": "2026-12-26 → 2026-12-29"
+    },
+    {
+      "id": 161853717,
+      "fecha": "2026-12-28",
+      "importe": 500000,
+      "beneficiario": "P2817800B AYTO. DE VILLANUEVA DE PERALES",
+      "nif": null,
+      "convocatoria": "Sub.  directas munI. sierra oeste inve. mun para normalidad economica",
+      "territorio": "COMUNIDAD DE MADRID",
+      "organo": "CONSEJERÍA DE PRESIDENCIA, JUSTICIA Y ADMINISTRACIÓN LOCAL",
+      "data_kind": "official",
+      "window": "2026-12-26 → 2026-12-29"
+    },
+    {
+      "id": 161853716,
+      "fecha": "2026-12-28",
+      "importe": 500000,
+      "beneficiario": "P2805100A AYTO DE CHAPINERIA",
+      "nif": null,
+      "convocatoria": "Sub.  directas munI. sierra oeste inve. mun para normalidad economica",
+      "territorio": "COMUNIDAD DE MADRID",
+      "organo": "CONSEJERÍA DE PRESIDENCIA, JUSTICIA Y ADMINISTRACIÓN LOCAL",
+      "data_kind": "official",
+      "window": "2026-12-26 → 2026-12-29"
+    },
+    {
+      "id": 161853715,
+      "fecha": "2026-12-28",
+      "importe": 500000,
+      "beneficiario": "P2811900F AYTO DE QUIJORNA",
+      "nif": null,
+      "convocatoria": "Sub.  directas munI. sierra oeste inve. mun para normalidad economica",
+      "territorio": "COMUNIDAD DE MADRID",
+      "organo": "CONSEJERÍA DE PRESIDENCIA, JUSTICIA Y ADMINISTRACIÓN LOCAL",
+      "data_kind": "official",
+      "window": "2026-12-26 → 2026-12-29"
+    },
+    {
+      "id": 161853713,
+      "fecha": "2026-12-28",
+      "importe": 500000,
+      "beneficiario": "P2805600J AYTO DE FRESNEDILLAS DE LA OLIVA",
+      "nif": null,
+      "convocatoria": "Sub.  directas munI. sierra oeste inve. mun para normalidad economica",
+      "territorio": "COMUNIDAD DE MADRID",
+      "organo": "CONSEJERÍA DE PRESIDENCIA, JUSTICIA Y ADMINISTRACIÓN LOCAL",
+      "data_kind": "official",
+      "window": "2026-12-26 → 2026-12-29"
+    },
+    {
+      "id": 161853711,
+      "fecha": "2026-12-28",
+      "importe": 500000,
+      "beneficiario": "P2804200J AYTO DE COLMENAR DEL ARROYO",
+      "nif": null,
+      "convocatoria": "Sub.  directas munI. sierra oeste inve. mun para normalidad economica",
+      "territorio": "COMUNIDAD DE MADRID",
+      "organo": "CONSEJERÍA DE PRESIDENCIA, JUSTICIA Y ADMINISTRACIÓN LOCAL",
+      "data_kind": "official",
+      "window": "2026-12-26 → 2026-12-29"
+    },
+    {
+      "id": 161853710,
+      "fecha": "2026-12-28",
+      "importe": 500000,
+      "beneficiario": "P2801700B AYTO DE BATRES",
+      "nif": null,
+      "convocatoria": "Sub.  directas munI. sierra oeste inve. mun para normalidad economica",
+      "territorio": "COMUNIDAD DE MADRID",
+      "organo": "CONSEJERÍA DE PRESIDENCIA, JUSTICIA Y ADMINISTRACIÓN LOCAL",
+      "data_kind": "official",
+      "window": "2026-12-26 → 2026-12-29"
+    }
+  ],
   "top_contracts": [
     {
-      "folder": "CONTR 2026 0000133421",
-      "title": "50 viviendas protegidas rgv y anejos vinculados en c/cerrojo 28. málaga",
-      "organo": "Agencia de Vivienda y Rehabilitación de Andalucía (AVRA)",
-      "importe": 7215944.58,
-      "source_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=944692",
+      "folder": "A/OBR-036555/2026",
+      "title": "Contrato de obras para la ejecución de la fase 1 y fase 2 de la reforma integral del Hospital Universitario la Paz",
+      "organo": "Agencia de Contratación Sanitaria de la Comunidad de Madrid",
+      "importe": 633364263.35,
+      "source_url": "https://contratos-publicos.comunidad.madrid/contrato-publico/contrato-obras-ejecucion-fase-1-fase-2-reforma-integral-hospital-universitario-paz",
       "data_kind": "official_sample"
     },
     {
-      "folder": "1004_0005-CP01-2026-000256",
-      "title": "NAVARRO VILLOSLADA_Contrato de obras de ampliación de ala sur",
+      "folder": "DTEC-PATRIM-0002-2026-EDIF",
+      "title": "Planifica Madrid. Proyectos y Obras, M.P., S.A. DTEC-PATRIM-0002-2026-EDIF.Oferta Pública del Inmueble del Paseo General Martinez Campos, 35 (Madrid) propiedad de Planifica Madrid, Proyectos y Obras, M.P., S.A. en el marco del Plan de comercialización de Inmuebles de 2026",
+      "organo": "Planifica Madrid, Proyectos y Obras, S.A.",
+      "importe": 6694201.0,
+      "source_url": "https://contratos-publicos.comunidad.madrid/contrato-publico/planifica-madrid-proyectos-obras-mp-sa-dtec-patrim-0002-2026-edifoferta-publica",
+      "data_kind": "official_sample"
+    },
+    {
+      "folder": "3051_cont_servicios / 2026 /10",
+      "title": "Gestión de los servicios de portería, socorrismo, mantenimiento, limpieza y otros SAN JORGE",
+      "organo": "Junta de Gobierno Local",
+      "importe": 2966776.68,
+      "source_url": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=2611261635521395940C",
+      "data_kind": "official_sample"
+    },
+    {
+      "folder": "3184_IBE027/2026",
+      "title": "IBE027/2026 Suministro de 44 camas UCI para el SNS-O",
+      "organo": "SERVICIO NAVARRO DE SALUD - OSASUNBIDEA",
+      "importe": 1232000.0,
+      "source_url": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=26112708303241FB25DD",
+      "data_kind": "official_sample"
+    },
+    {
+      "folder": "2026-0461-PRO",
+      "title": "Contrato de Servicios para la Retransmisión de los festejos Taurinos durante 2027.",
+      "organo": "Radio Televisión Madrid, S.A.",
+      "importe": 854906.25,
+      "source_url": "https://contratos-publicos.comunidad.madrid/contrato-publico/contrato-servicios-retransmision-festejos-taurinos-2027",
+      "data_kind": "official_sample"
+    },
+    {
+      "folder": "8072_309/26",
+      "title": "Pavimentación y Renovación de redes de las calles SAN JUAN y DON TADEO en PERALTA",
+      "organo": "Presidencia de la Mancomunidad de Mairaga",
+      "importe": 528676.56,
+      "source_url": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=261208210447520DC291",
+      "data_kind": "official_sample"
+    },
+    {
+      "folder": "1004_0005-CP01-2026-000190",
+      "title": "Instalación de climatización de oficinas en Palacio Ezpeleta _Departamento de Educación",
       "organo": "el director general de Infraestructuras, Digitalización y Servicios Educativos",
-      "importe": 639949.29,
-      "source_url": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=261223133908F9E49AC3",
+      "importe": 390041.17,
+      "source_url": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=261125141703634C5ADC",
       "data_kind": "official_sample"
     },
     {
-      "folder": "2026/99",
-      "title": "L’objecte del contracte és l’execució de les obres del Projecte bàsic i d’execució per a la integració de l’espai del Camp Municipal d’Esports de Riba-roja d’Ebre, fase II, al carrer Casetes, 21. Comprèn les unitats pendents, els acabats dels edificis de serveis i magatzems, paviments, instal·lacions, connexions, jardineria i equipaments i les adaptacions definides en el projecte de setembre de 2026, partint de l’obra realment executada. No inclou la nova execució ni l’abonament duplicat d’unitats o materials ja incorporats o satisfets en el contracte anterior.",
-      "organo": "Ajuntament de Riba-roja d'Ebre",
-      "importe": 318049.14,
-      "source_url": "https://contractaciopublica.cat/ca/detall-publicacio/855b62a6-d80f-49ec-b878-63ac841efdbc/300982610",
+      "folder": "3184_IBE035/2026",
+      "title": "IBE035/2026 Suministro de equipamiento de Ecobroncoscopia para el Servicio de Neumología del HUN",
+      "organo": "SERVICIO NAVARRO DE SALUD - OSASUNBIDEA",
+      "importe": 330578.52,
+      "source_url": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=2611270924251FCF2372",
       "data_kind": "official_sample"
     },
     {
-      "folder": "21/2026",
-      "title": "L’objecte d’aquest contracte és el servei de neteja dels edificis propietat de l’Institut Català de Finances (ICF, en endavant), respectivament situats a Gran Via de les Corts Catalanes 635 i a Via Augusta 252 de Barcelona, segons l’establert al Plec de Prescripcions tècniques i mitjançant contractació basada en el lot 3 de l’Acord marc de la Comissió Central de Subministraments (CCS) dels serveis de neteja (Exp. CCS 2026-2).",
-      "organo": "Institut Català de Finances (ICF)",
-      "importe": 229966.12,
-      "source_url": "https://contractaciopublica.cat/ca/detall-publicacio/ae8c0e7f-4272-4622-9fe6-c04c0a9eb224/300982611",
+      "folder": "A/SER-044255/2026",
+      "title": "Servicio de gestión documental y digitalización de archivos de la Dirección General de Inspección y Ordenación Sanitaria de la Consejería de Sanidad de la Comunidad de Madrid",
+      "organo": "Consejería de Sanidad",
+      "importe": 210277.65,
+      "source_url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-gestion-documental-digitalizacion-archivos-direccion-general-inspeccion",
       "data_kind": "official_sample"
     },
     {
-      "folder": "2026_25 CON X2026002573",
-      "title": "Els projectes contemplen les accions necessàries per adequar els equipaments, i adaptar-los a la normativa vigent que els hi és d’aplicació pel que fa a la prevenció d’incendis en la sala polivalent, i pel que fa al reglament electrotècnic de baixa tensió per a la totalitat del recinte de la Rogelio Rojo.",
-      "organo": "Ajuntament de Masquefa",
-      "importe": 180723.71,
-      "source_url": "https://contractaciopublica.cat/ca/detall-publicacio/4ba3e5aa-6a0a-407a-9743-229e568fd459/300981305",
+      "folder": "A/SER-038411/2026",
+      "title": "Formación en idiomas (2 Lotes)",
+      "organo": "Consejería de Economía, Hacienda y Empleo",
+      "importe": 194086.0,
+      "source_url": "https://contratos-publicos.comunidad.madrid/contrato-publico/formacion-idiomas-2-lotes",
       "data_kind": "official_sample"
     },
     {
-      "folder": "2023-0-24",
-      "title": "Servicio de mantenimiento de todos los aparatos elevadores y escaleras mecánicas marca KONE instalados en el edificio del Centro de Actividades Ambulatorias, perteneciente al Hospital Universitario 12 de Octubre.",
-      "organo": "Hospital Universitario 12 de Octubre",
-      "importe": 118195.0,
-      "source_url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-mantenimiento-todos-aparatos-elevadores-escaleras-mecanicas-marca-kone",
+      "folder": "2026-0-042 (A/SER-034583/2026)",
+      "title": "Servicio Integral de lavandería para el Hospital Virgen de la Torre, adscrito al Hospital Universitario Infanta Leonor",
+      "organo": "Hospital Universitario Infanta Leonor",
+      "importe": 146400.0,
+      "source_url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-integral-lavanderia-hospital-virgen-torre-adscrito-hospital-0",
       "data_kind": "official_sample"
     },
     {
-      "folder": "8040_ 362912W",
-      "title": "Suministroy montaje de nuevo sistema de juegos infantiles en varios emplazamientos de Murchante",
-      "organo": "Alcalde del Ayuntamiento de Murchante",
-      "importe": 117000.0,
-      "source_url": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=261218142904C421E83E",
+      "folder": "A/SER-045709/2026",
+      "title": "Servicios para la redacción del proyecto básico y de ejecución de obras, la dirección facultativa de la obra (dirección de obra y dirección de ejecución de obra), la coordinación de seguridad y salud en obra y el control de calidad de las obras de ampliación de las urgencias generales en el Hospital Universitario Severo Ochoa",
+      "organo": "Hospital Universitario Severo Ochoa",
+      "importe": 139125.9,
+      "source_url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicios-redaccion-proyecto-basico-ejecucion-obras-direccion-facultativa-obra-2",
       "data_kind": "official_sample"
     },
     {
-      "folder": "X2025000084",
-      "title": "Obres de Pavimentació d'un tram del camí de Milany i d'un tram del Camí de Sant Bartomeu de Covildases",
-      "organo": "Ajuntament de Vidrà",
-      "importe": 91044.25,
-      "source_url": "https://contractaciopublica.cat/ca/detall-publicacio/265480c2-77ab-47a0-97fb-1dffde911921/300949189",
+      "folder": "8378_Resolución 819/2026 de 4 de diciembre",
+      "title": "Obras de reforma de la comisaría de Policía Foral de Navarra en Elizondo",
+      "organo": "Jefe de la Policía Foral de Navarra",
+      "importe": 85403.5,
+      "source_url": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=2612101204524A07CA74",
       "data_kind": "official_sample"
     },
     {
-      "folder": "5041/2026",
-      "title": "L’objecte del contractes es la contractació del subministrament de llicències en modalitat SaaS del programari de gestió de Recursos humans, GC-Epsilon i del portal del empleat, un servei de suport a l’usuari (SAU) de 8h anuals, 3 cursos UFC, així com un servei de suport estès en forma de bossa de 50 jornades anuals (de 7 hores/jornada), per a la migració e implantació al SaaS, configuració de la GT del producte d’acord a les necessitats pròpies de l’Ajuntament de Vandellòs i l’Hospitalet de l’Infant.",
-      "organo": "Ajuntament de Vandellòs i l'Hospitalet de l'Infant",
-      "importe": 77585.5,
-      "source_url": "https://contractaciopublica.cat/ca/detall-publicacio/f401a270-068d-4470-b95d-a2569ded9b1e/300982609",
+      "folder": "175-2026",
+      "title": "Suministro para la suscripción de las licencias sondas NDR NOZOMI para Canal de Isabel II, S.A., M.P.",
+      "organo": "Canal de Isabel II, S.A.",
+      "importe": 73210.9,
+      "source_url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-suscripcion-licencias-sondas-ndr-nozomi-canal-isabel-ii-sa-mp",
       "data_kind": "official_sample"
     },
     {
-      "folder": "8363_1/2026",
-      "title": "Licitación obras de renovación de la cubierta de la casa concejil de Baríndano.",
-      "organo": "JUNTA CONCEJIL DE BARINDANO",
-      "importe": 57505.03,
-      "source_url": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=2612272120300FE6B905",
-      "data_kind": "official_sample"
-    },
-    {
-      "folder": "2026ENP001",
-      "title": "Servicios de consultoría especializada para el desarrollo del Programa Tolosaldea Digitala",
-      "organo": "Tolosaldea Garatzen, S.A.-Consejo de Administración de la Sociedad",
-      "importe": 53000.0,
-      "source_url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso772063/es_doc/index.html",
-      "data_kind": "official_sample"
-    },
-    {
-      "folder": "0817530/2027/01",
-      "title": "Servei de neteja de l’Institut Bruguers de Gavà",
-      "organo": "Departament d'Educació i Formació Professional",
-      "importe": 45249.75,
-      "source_url": "https://contractaciopublica.cat/ca/detall-publicacio/08e09df4-1f32-429d-875f-a79c269ff27f/300982617",
-      "data_kind": "official_sample"
-    },
-    {
-      "folder": "2752/2026",
-      "title": "Subministrament i instal·lació d'un teló (cortina) tallafocs tèxtil, amb classificació al foc EI-120 (o superior) i sistema d'irrigació, en substitució del teló tallafocs actual del Teatre del Centre Cultural Infant Pere, que es troba espatllat i fora de servei, d'acord amb la forma, l'abast, les condicions i l'extensió que es determinin en el plec de prescripcions tècniques",
-      "organo": "Ajuntament de Vandellòs i l'Hospitalet de l'Infant",
-      "importe": 31400.0,
-      "source_url": "https://contractaciopublica.cat/ca/detall-publicacio/865061e8-0412-4484-ba01-979f01302cd7/300982608",
-      "data_kind": "official_sample"
-    },
-    {
-      "folder": "27/2026",
-      "title": "L’objecte del contracte el constitueix la prestació dels serveis de corredoria d’assegurances per al Grup l’Institut Català de Finances i les empreses i entitats en les quals participa en el 100% del capital social, segons les característiques i requisits descrits al Plec de Prescripcions Tècniques.",
-      "organo": "Institut Català de Finances (ICF)",
-      "importe": 22500.0,
-      "source_url": "https://contractaciopublica.cat/ca/detall-publicacio/95992f24-e8e8-456a-ac7d-9ae5ccd6655a/300982614",
-      "data_kind": "official_sample"
-    },
-    {
-      "folder": "8350_AB.12.2026",
-      "title": "Contrato de servicios de limpieza UAT Pamplona",
-      "organo": "FUNDACIÓN GIZAIN",
-      "importe": 4180.3,
-      "source_url": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=26122409015099C2C702",
+      "folder": "A/SER-016558/2026",
+      "title": "Servicios de mantenimiento preventivo y normativo de las instalaciones del sistema de extinción manual de incendios del Hospital General Universitario Gregorio Marañón.",
+      "organo": "Hospital General Universitario Gregorio Marañón",
+      "importe": 72059.25,
+      "source_url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicios-mantenimiento-preventivo-normativo-instalaciones-sistema-extincion",
       "data_kind": "official_sample"
     }
   ],
