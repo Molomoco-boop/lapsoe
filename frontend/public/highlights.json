@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T13:27:21.579979Z",
+  "generated_at": "2027-01-02T11:59:05.855731Z",
   "generated_by": "github-actions",
   "architecture": {
     "homepage": "cached_highlights_on_github",
@@ -7,13 +7,13 @@
     "hosting_note": "PC apagado OK: Pages + Worker + caché en GitHub."
   },
   "bdns_totals": {
-    "convocatorias_total": 675189,
-    "concesiones_total": 14157407,
+    "convocatorias_total": 675193,
+    "concesiones_total": 14208535,
     "provenance": "BDNS API totalElements",
     "data_kind": "official"
   },
   "placsp_meta": {
-    "feed_updated": "2027-01-01T03:00:33.545+01:00",
+    "feed_updated": "2027-01-02T03:00:25.054+01:00",
     "entries_sampled": 80,
     "provenance": "PLACSP Atom sindicacion_1044",
     "data_kind": "official_sample"
@@ -22,7 +22,7 @@
     {
       "id": "bdns-universe",
       "eyebrow": "Universo BDNS · oficial",
-      "value_num": 14157407,
+      "value_num": 14208535,
       "value_kind": "number",
       "title": "concesiones de ayudas registradas",
       "note": "Metadato oficial totalElements",
@@ -61,7 +61,7 @@
       "territorio": "PRINCIPADO DE ASTURIAS",
       "organo": "AGENCIA DE CIENCIA, COMPETITIVIDAD EMPRESARIAL E INNOVACIÓN",
       "data_kind": "official",
-      "window": "2026-12-29 → 2027-01-01"
+      "window": "2026-12-30 → 2027-01-02"
     },
     {
       "id": 162127617,
@@ -73,7 +73,7 @@
       "territorio": "PRINCIPADO DE ASTURIAS",
       "organo": "AGENCIA DE CIENCIA, COMPETITIVIDAD EMPRESARIAL E INNOVACIÓN",
       "data_kind": "official",
-      "window": "2026-12-29 → 2027-01-01"
+      "window": "2026-12-30 → 2027-01-02"
     },
     {
       "id": 162127600,
@@ -85,7 +85,7 @@
       "territorio": "PRINCIPADO DE ASTURIAS",
       "organo": "AGENCIA DE CIENCIA, COMPETITIVIDAD EMPRESARIAL E INNOVACIÓN",
       "data_kind": "official",
-      "window": "2026-12-29 → 2027-01-01"
+      "window": "2026-12-30 → 2027-01-02"
     },
     {
       "id": 162127626,
@@ -97,7 +97,7 @@
       "territorio": "PRINCIPADO DE ASTURIAS",
       "organo": "AGENCIA DE CIENCIA, COMPETITIVIDAD EMPRESARIAL E INNOVACIÓN",
       "data_kind": "official",
-      "window": "2026-12-29 → 2027-01-01"
+      "window": "2026-12-30 → 2027-01-02"
     },
     {
       "id": 162127637,
@@ -109,7 +109,7 @@
       "territorio": "PRINCIPADO DE ASTURIAS",
       "organo": "AGENCIA DE CIENCIA, COMPETITIVIDAD EMPRESARIAL E INNOVACIÓN",
       "data_kind": "official",
-      "window": "2026-12-29 → 2027-01-01"
+      "window": "2026-12-30 → 2027-01-02"
     },
     {
       "id": 162127633,
@@ -121,7 +121,7 @@
       "territorio": "PRINCIPADO DE ASTURIAS",
       "organo": "AGENCIA DE CIENCIA, COMPETITIVIDAD EMPRESARIAL E INNOVACIÓN",
       "data_kind": "official",
-      "window": "2026-12-29 → 2027-01-01"
+      "window": "2026-12-30 → 2027-01-02"
     },
     {
       "id": 162127623,
@@ -133,7 +133,7 @@
       "territorio": "PRINCIPADO DE ASTURIAS",
       "organo": "AGENCIA DE CIENCIA, COMPETITIVIDAD EMPRESARIAL E INNOVACIÓN",
       "data_kind": "official",
-      "window": "2026-12-29 → 2027-01-01"
+      "window": "2026-12-30 → 2027-01-02"
     },
     {
       "id": 162127635,
@@ -145,7 +145,7 @@
       "territorio": "PRINCIPADO DE ASTURIAS",
       "organo": "AGENCIA DE CIENCIA, COMPETITIVIDAD EMPRESARIAL E INNOVACIÓN",
       "data_kind": "official",
-      "window": "2026-12-29 → 2027-01-01"
+      "window": "2026-12-30 → 2027-01-02"
     },
     {
       "id": 162127629,
@@ -157,7 +157,7 @@
       "territorio": "PRINCIPADO DE ASTURIAS",
       "organo": "AGENCIA DE CIENCIA, COMPETITIVIDAD EMPRESARIAL E INNOVACIÓN",
       "data_kind": "official",
-      "window": "2026-12-29 → 2027-01-01"
+      "window": "2026-12-30 → 2027-01-02"
     },
     {
       "id": 162127607,
@@ -169,7 +169,7 @@
       "territorio": "PRINCIPADO DE ASTURIAS",
       "organo": "AGENCIA DE CIENCIA, COMPETITIVIDAD EMPRESARIAL E INNOVACIÓN",
       "data_kind": "official",
-      "window": "2026-12-29 → 2027-01-01"
+      "window": "2026-12-30 → 2027-01-02"
     },
     {
       "id": 162127662,
@@ -181,7 +181,7 @@
       "territorio": "PRINCIPADO DE ASTURIAS",
       "organo": "AGENCIA DE CIENCIA, COMPETITIVIDAD EMPRESARIAL E INNOVACIÓN",
       "data_kind": "official",
-      "window": "2026-12-29 → 2027-01-01"
+      "window": "2026-12-30 → 2027-01-02"
     },
     {
       "id": 162127602,
@@ -193,7 +193,7 @@
       "territorio": "PRINCIPADO DE ASTURIAS",
       "organo": "AGENCIA DE CIENCIA, COMPETITIVIDAD EMPRESARIAL E INNOVACIÓN",
       "data_kind": "official",
-      "window": "2026-12-29 → 2027-01-01"
+      "window": "2026-12-30 → 2027-01-02"
     },
     {
       "id": 162127672,
@@ -205,7 +205,7 @@
       "territorio": "PRINCIPADO DE ASTURIAS",
       "organo": "AGENCIA DE CIENCIA, COMPETITIVIDAD EMPRESARIAL E INNOVACIÓN",
       "data_kind": "official",
-      "window": "2026-12-29 → 2027-01-01"
+      "window": "2026-12-30 → 2027-01-02"
     },
     {
       "id": 162127605,
@@ -217,7 +217,7 @@
       "territorio": "PRINCIPADO DE ASTURIAS",
       "organo": "AGENCIA DE CIENCIA, COMPETITIVIDAD EMPRESARIAL E INNOVACIÓN",
       "data_kind": "official",
-      "window": "2026-12-29 → 2027-01-01"
+      "window": "2026-12-30 → 2027-01-02"
     },
     {
       "id": 162127625,
@@ -229,7 +229,7 @@
       "territorio": "PRINCIPADO DE ASTURIAS",
       "organo": "AGENCIA DE CIENCIA, COMPETITIVIDAD EMPRESARIAL E INNOVACIÓN",
       "data_kind": "official",
-      "window": "2026-12-29 → 2027-01-01"
+      "window": "2026-12-30 → 2027-01-02"
     }
   ],
   "top_contracts": [
@@ -330,6 +330,14 @@
       "data_kind": "official_sample"
     },
     {
+      "folder": "3184_FARM F142-2026",
+      "title": "Acuerdo Público de Adquisición de Medicamentos exclusivos (FARM F142/2026) para el suministro de los medicamentos exclusivos con destino a los servicios de farmacia de los centros dependientes del Servicio Navarro de Salud-Osasunbidea.",
+      "organo": "Director Gerente del Servicio Navarro de Salud-Osasunbidea",
+      "importe": 1314924.0,
+      "source_url": "https://hacienda.navarra.es/sicpportal/ctaDatosAdjudicacion.aspx?cod=3184&Ticket=26123111081009899769",
+      "data_kind": "official_sample"
+    },
+    {
       "folder": "CONTR 2026 0000412636",
       "title": "0001139/2026 acuerdo marco con varias empresas por el que se fijan las condiciones para el suministro de material genérico para higiene y protección: guantes de nitrilo con destino a los centros sanitarios que integran la central provincial de compras de granada (amsu043-2026)",
       "organo": "Servicio Andaluz de Salud",
@@ -343,14 +351,6 @@
       "organo": "Grupo Euskal Irrati Telebista-Director/a General de EITB",
       "importe": 975776.25,
       "source_url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso642643/es_doc/index.html",
-      "data_kind": "official_sample"
-    },
-    {
-      "folder": "URB02-10/2026",
-      "title": "Execució de les obres de clavament per empenta horitzontal pel creuament de vies d’ADIF de la línia de Rodalies de Barcelona R1 en l’àmbit del PMU-11 IVECO-RENFE/ FARINERA de tub d’acer de 1400 mm de diàmetre.",
-      "organo": "Promocions Urbanístiques de Mataró, SA",
-      "importe": 811533.95,
-      "source_url": "https://contractaciopublica.cat/ca/detall-publicacio/38248a44-00e6-4a69-a4b9-0f05fc596434/300986713",
       "data_kind": "official_sample"
     }
   ],
